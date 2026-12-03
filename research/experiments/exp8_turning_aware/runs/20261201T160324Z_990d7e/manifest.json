@@ -1,0 +1,145 @@
+{
+  "experiment_id": "Exp8_Turning_Aware",
+  "run_id": "20261201T160324Z_990d7e",
+  "created_utc": "2026-12-01T16:05:42.438780+00:00",
+  "code_revision": "source-sha256:2cc91a768ec1100a",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "2cc91a768ec1100a9cde301a55c336a08f2633cfaac555a764de3b12a56edcfa",
+    "short_id": "source-sha256:2cc91a768ec1100a",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp8_turning_aware.run_exp8_benchmark",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\run_exp8_benchmark.py",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "model_training",
+    "prediction_persistence",
+    "bootstrap_ci"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "experiment": "Experiment 8: Turning-Aware False-Alarm Suppression",
+    "dataset": "FoG-STAR",
+    "sensor": "ankleL 6-axis IMU (60 Hz)",
+    "window_sec": 0.5,
+    "stride_sec": 0.25,
+    "horizon_sec": 3.0,
+    "evaluation": "16-fold LOSO",
+    "random_state": 42,
+    "n_bootstrap": 1000,
+    "baselines": {
+      "B_Gyro_63_1of1": {
+        "sens_pct": 31.46,
+        "fa_hr": 297.61,
+        "eligible": 89
+      },
+      "D_AccGyro_Turning_132_1of1": {
+        "sens_pct": 28.09,
+        "fa_hr": 240.21,
+        "eligible": 89
+      }
+    },
+    "configurations": [
+      "A_Baseline_B_Gyro_63",
+      "A_Baseline_D_AccGyro_Turning_132",
+      "B_TurningContext_Features",
+      "C_TwoStage_Hierarchical",
+      "D_TurningConditioned_Logic"
+    ],
+    "n_jobs": -1,
+    "turning_threshold": 0.5,
+    "config_d_turn_prob_threshold": 0.35,
+    "stride_samples": 15,
+    "cache_dir": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning"
+  },
+  "inputs": {
+    "config": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\experiment8_config.json",
+      "exists": true,
+      "size_bytes": 659,
+      "sha256": "2dd7252c77fb0de884c4863e874690e7acfa0ac5018b2fe5b89c62da9b2bae10"
+    },
+    "features_exp7": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\features_exp7.npz",
+      "exists": true,
+      "size_bytes": 16285654,
+      "sha256": "a85b503cb7e3c0c2bc791fea691f8673508ff02aa8435e88007b80d2e665ca8a"
+    },
+    "meta_exp7": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\meta_exp7.csv",
+      "exists": true,
+      "size_bytes": 677127,
+      "sha256": "5b3b7d58804ed4116e4c37b6ab33e70f03c7472147aaae73765f3f76ee6d852f"
+    }
+  },
+  "outputs": {
+    "baseline_regression_check.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\baseline_regression_check.json",
+      "size_bytes": 397,
+      "sha256": "bbcef920ef5e7af2b635e9095c3a5d727e530ef0ca77668d851785cbca10ad86"
+    },
+    "A_Baseline_B_Gyro_63.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\predictions\\A_Baseline_B_Gyro_63.csv",
+      "size_bytes": 1428894,
+      "sha256": "33a4b54ba495bd91d3ee886427dc36ba420890c688d331e52cc74e8cf6fe5666"
+    },
+    "A_Baseline_D_AccGyro_Turning_132.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\predictions\\A_Baseline_D_AccGyro_Turning_132.csv",
+      "size_bytes": 1568453,
+      "sha256": "071c0b65ed1fbf437dea941f041f1e66a5e662fcdeb2b74294b0ebe114428378"
+    },
+    "B_TurningContext_Features.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\predictions\\B_TurningContext_Features.csv",
+      "size_bytes": 1486788,
+      "sha256": "668f2a4e6967d894e3662f07da94f70d0949a00e21ca89a5d170e38a20ec0165"
+    },
+    "C_TwoStage_Hierarchical.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\predictions\\C_TwoStage_Hierarchical.csv",
+      "size_bytes": 1463478,
+      "sha256": "e14b549a468ddc4ff04a81e52d302185d14910f8401cfd0f0324e334910585f8"
+    },
+    "D_TurningConditioned_Logic.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\predictions\\D_TurningConditioned_Logic.csv",
+      "size_bytes": 1498331,
+      "sha256": "35dcbc5d24a9b5338443181fd14c408c78d6bd0ecca9da0059c79328a0ce0bec"
+    },
+    "exp8_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\exp8_results.csv",
+      "size_bytes": 1896,
+      "sha256": "e21429bfb4400286b37f4e84b50e2daa72e54db76170d03de7e74b869242df6b"
+    },
+    "exp8_participant_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\exp8_participant_breakdown.csv",
+      "size_bytes": 7544,
+      "sha256": "4b4c2282192285bdb160e4f89de54d0da63688d30a410c69563075b89369f1c6"
+    },
+    "exp8_activity_fa_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\exp8_activity_fa_breakdown.csv",
+      "size_bytes": 306,
+      "sha256": "b388683afa9f31b6181b643e9683a98ba9366e7dd69acc14f84cb34462fa9f57"
+    },
+    "raw_fold_results.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\raw_fold_results.json",
+      "size_bytes": 103606,
+      "sha256": "a79dbb45e377391c7100e7cac63d3dc6165ba531efa8b42bba7cacf050863b6c"
+    },
+    "plot_exp8_tradeoff_ci.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\plot_exp8_tradeoff_ci.png",
+      "size_bytes": 92825,
+      "sha256": "fa4150f870c8aa2a490b7bb1bbbd17170a0ce272fd3e97d26567bb670d9eff36"
+    },
+    "plot_exp8_activity_fa.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp8_turning_aware\\runs\\20261201T160324Z_990d7e\\plot_exp8_activity_fa.png",
+      "size_bytes": 80597,
+      "sha256": "f306dfef5717fc6e252d24cf8d4ce61fec1cf9d93fb1a976c6df183c001b0cc9"
+    }
+  }
+}

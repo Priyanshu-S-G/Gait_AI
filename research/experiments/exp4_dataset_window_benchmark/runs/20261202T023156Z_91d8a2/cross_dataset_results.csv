@@ -1,0 +1,17 @@
+train_dataset,test_dataset,window_sec,horizon_sec,model,eligible_episodes,warned_episodes,onset_coincident_only,episode_sensitivity_pct,lead_time_median_sec,lead_time_mean_sec,nonfog_exposure_hours,grouped_false_warnings,false_warnings_per_hour,prefog_window_precision,prefog_window_recall,prefog_window_f1,macro_f1
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,2.0,RandomForest,92,12,0,13.04,0.75,0.792,0.4932,209,423.77,0.039,0.0202,0.0266,0.3142
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,2.0,RandomForest,223,27,3,12.11,0.75,0.852,3.1385,522,166.32,0.0411,0.0218,0.0285,0.3298
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,2.0,ExtraTrees,92,6,2,6.52,1.0,0.875,0.4932,128,259.53,0.0385,0.0124,0.0188,0.339
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,2.0,ExtraTrees,223,21,1,9.42,1.0,1.06,3.1385,240,76.47,0.062,0.0154,0.0246,0.26
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,2.0,HistGradientBoosting,92,70,5,76.09,1.0,1.043,0.4932,1026,2080.32,0.0526,0.2158,0.0845,0.2539
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,2.0,HistGradientBoosting,223,90,11,40.36,1.0,1.011,3.1385,1799,573.2,0.0488,0.1179,0.069,0.2504
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,2.0,LogisticRegression,92,60,3,65.22,1.5,1.183,0.4932,853,1729.54,0.0695,0.2469,0.1085,0.3092
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,2.0,LogisticRegression,223,187,7,83.86,1.25,1.19,3.1385,2667,849.76,0.0715,0.4183,0.1221,0.2425
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,3.0,RandomForest,89,48,1,53.93,1.75,1.568,0.4704,340,722.76,0.1022,0.0705,0.0834,0.3202
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,3.0,RandomForest,206,83,3,40.29,1.75,1.545,3.0801,1278,414.92,0.0598,0.0574,0.0586,0.3143
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,3.0,ExtraTrees,89,33,1,37.08,1.75,1.72,0.4704,258,548.45,0.0832,0.0449,0.0584,0.3326
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,3.0,ExtraTrees,206,47,3,22.82,1.5,1.489,3.0801,449,145.77,0.0782,0.0269,0.0401,0.287
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,3.0,HistGradientBoosting,89,77,1,86.52,2.25,2.123,0.4704,958,2036.49,0.0984,0.3075,0.1491,0.2656
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,3.0,HistGradientBoosting,206,147,5,71.36,2.0,1.714,3.0801,2148,697.37,0.071,0.1673,0.0996,0.2723
+DAPHNET (60Hz mag),FoG-STAR (60Hz mag),0.5,3.0,LogisticRegression,89,64,0,71.91,2.25,2.07,0.4704,793,1685.74,0.1103,0.2554,0.154,0.3148
+FoG-STAR (60Hz mag),DAPHNET (60Hz mag),0.5,3.0,LogisticRegression,206,190,3,92.23,2.25,2.011,3.0801,2820,915.54,0.0953,0.4245,0.1557,0.2474

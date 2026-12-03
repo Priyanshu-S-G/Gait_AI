@@ -1,0 +1,111 @@
+{
+  "experiment": "Experiment 5: False-Alarm Suppression and Practical Prediction Optimization",
+  "random_state": 42,
+  "baseline": {
+    "dataset": "DAPHNET",
+    "sensor_location": "left_shank",
+    "channels": [
+      1,
+      2,
+      3
+    ],
+    "sampling_rate_hz": 64,
+    "window_sec": 0.5,
+    "window_samples": 32,
+    "stride_sec": 0.25,
+    "stride_samples": 16,
+    "horizon_sec": 3.0,
+    "horizon_samples": 192,
+    "model": "RandomForestClassifier(n_estimators=100, class_weight='balanced', min_samples_leaf=2, random_state=42)",
+    "manifestors": [
+      "S01",
+      "S02",
+      "S03",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "expected_exp4_baseline": {
+      "eligible_episodes": 206,
+      "warned_episodes": 73,
+      "episode_sensitivity_pct": 35.44,
+      "lead_time_median_sec": 1.25,
+      "false_warnings_per_hour": 167.85
+    }
+  },
+  "thresholds": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "temporal_confirmations": [
+    {
+      "name": "1-of-1 (single)",
+      "k": 1,
+      "n": 1
+    },
+    {
+      "name": "2-of-2 (consecutive)",
+      "k": 2,
+      "n": 2
+    },
+    {
+      "name": "3-of-3 (consecutive)",
+      "k": 3,
+      "n": 3
+    },
+    {
+      "name": "2-of-3",
+      "k": 2,
+      "n": 3
+    },
+    {
+      "name": "2-of-4",
+      "k": 2,
+      "n": 4
+    },
+    {
+      "name": "3-of-4",
+      "k": 3,
+      "n": 4
+    },
+    {
+      "name": "3-of-5",
+      "k": 3,
+      "n": 5
+    }
+  ],
+  "cooldown_sec_list": [
+    0.0,
+    2.0,
+    5.0,
+    10.0,
+    15.0
+  ],
+  "operating_point_fa_caps": [
+    100.0,
+    50.0,
+    20.0,
+    10.0,
+    5.0
+  ],
+  "personalization_threshold_analysis": {
+    "purge_sec": 5.0,
+    "purge_samples": 320,
+    "budgets": [
+      "B0_global",
+      "B1_first3",
+      "B3_first50pct"
+    ]
+  }
+}

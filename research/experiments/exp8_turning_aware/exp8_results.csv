@@ -1,0 +1,11 @@
+configuration,post_processing,eligible_episodes,warned_episodes,missed_episodes,onset_coincident_only,episode_sensitivity_pct,lead_time_median_sec,lead_time_mean_sec,nonfog_exposure_hours,raw_nonfog_warning_windows,post_processing_fa_events,false_warnings_per_hour,prefog_window_precision,prefog_window_recall,prefog_window_f1,sens_ci_95_low,sens_ci_95_high,fa_ci_95_low,fa_ci_95_high,macro_sensitivity_pct,macro_fa_per_hour
+A_Baseline_B_Gyro_63,single_window_1of1,89,28,61,0,31.46,1.5,1.42,0.4704,205,140,297.61,0.1678,0.049,0.0759,22.92,41.56,154.27,523.82,37.09,261.37
+A_Baseline_B_Gyro_63,causal_2of3,89,7,82,3,7.87,1.0,1.214,0.4704,205,46,97.79,0.1214,0.0174,0.0304,2.85,14.71,19.1,226.63,10.69,63.09
+A_Baseline_D_AccGyro_Turning_132,single_window_1of1,89,25,64,1,28.09,2.5,2.06,0.4704,155,113,240.21,0.1679,0.047,0.0734,19.18,39.77,119.29,393.4,34.74,189.05
+A_Baseline_D_AccGyro_Turning_132,causal_2of3,89,4,85,1,4.49,2.25,2.188,0.4704,155,22,46.77,0.1342,0.0204,0.0355,0.0,8.64,8.56,92.73,2.53,29.93
+B_TurningContext_Features,single_window_1of1,89,22,67,1,24.72,2.5,1.92,0.4704,146,108,229.58,0.1743,0.0388,0.0635,15.87,35.39,122.0,363.16,30.85,187.03
+B_TurningContext_Features,causal_2of3,89,3,86,2,3.37,1.75,1.417,0.4704,146,25,53.14,0.14,0.0143,0.0259,0.0,7.23,13.18,108.72,7.85,34.58
+C_TwoStage_Hierarchical,single_window_1of1,89,32,57,0,35.96,2.5,2.281,0.4704,167,138,293.36,0.186,0.0572,0.0875,26.43,44.74,185.83,400.1,37.01,267.7
+C_TwoStage_Hierarchical,causal_2of3,89,8,81,1,8.99,2.25,2.062,0.4704,167,22,46.77,0.2109,0.0276,0.0488,2.9,14.42,13.23,90.53,5.11,33.86
+D_TurningConditioned_Logic,single_window_1of1,89,40,49,2,44.94,2.25,1.837,0.4704,299,186,395.39,0.1611,0.0838,0.1102,33.33,60.01,211.85,618.22,52.71,341.94
+D_TurningConditioned_Logic,causal_2of3,89,8,81,2,8.99,1.875,1.562,0.4704,299,55,116.92,0.1093,0.0337,0.0515,3.42,16.67,39.25,224.21,15.86,89.42

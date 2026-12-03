@@ -1,0 +1,99 @@
+{
+  "experiment_id": "Exp9_Robustness_Validation",
+  "run_id": "20261201T172357Z_d16ea9",
+  "created_utc": "2026-12-01T17:24:04.845966+00:00",
+  "code_revision": "source-sha256:9240219579f9ed58",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "9240219579f9ed5887d3525c9b529d0776807bdf79b4d5438f814673b5d386b1",
+    "short_id": "source-sha256:9240219579f9ed58",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp9_robustness_validation.exp9_analysis",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\exp9_analysis.py --exp7-pred research/experiments/exp7_gyro_turning/runs/20261201T171804Z_62901f/predictions/D_AccGyro_Turning_132_RandomForest.csv --exp8-pred research/experiments/exp8_turning_aware/runs/20261201T171820Z_32c43f/predictions/C_TwoStage_Hierarchical.csv --sampling-rate-hz 60.0",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "prediction_validation",
+    "paired_comparison",
+    "paired_bootstrap",
+    "leadtime_and_plots"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "experiment": "Experiment 9: Robustness and Statistical Validation of Turning-Aware FoG Prediction",
+    "primary_comparison": {
+      "baseline": "Exp7_D_AccGyro_Turning_132",
+      "proposed": "Exp8_C_TwoStage_Hierarchical"
+    },
+    "dataset": "FoG-STAR",
+    "sensor": "ankleL 6-axis IMU (60 Hz)",
+    "stride_samples": 15,
+    "n_bootstrap": 1000,
+    "random_state": 42,
+    "mode": "from_saved_predictions",
+    "exp7_pred_path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\D_AccGyro_Turning_132_RandomForest.csv",
+    "exp8_pred_path": "research\\experiments\\exp8_turning_aware\\runs\\20261201T171820Z_32c43f\\predictions\\C_TwoStage_Hierarchical.csv",
+    "sampling_rate_hz": 60.0,
+    "onset_available": true
+  },
+  "inputs": {
+    "exp7_predictions": {
+      "kind": "file",
+      "path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\D_AccGyro_Turning_132_RandomForest.csv",
+      "exists": true,
+      "size_bytes": 1473392,
+      "sha256": "c78c86df16c97c48930796c02d813c206c7467a5c0d0381bb21b23fcc40a74dc"
+    },
+    "exp8_predictions": {
+      "kind": "file",
+      "path": "research\\experiments\\exp8_turning_aware\\runs\\20261201T171820Z_32c43f\\predictions\\C_TwoStage_Hierarchical.csv",
+      "exists": true,
+      "size_bytes": 1463481,
+      "sha256": "c0e5b6bb2d76eede75c44b661b2fea9cfdd2f01d155ed28eaf412a2d19bae86c"
+    }
+  },
+  "outputs": {
+    "exp9_participant_comparison.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\exp9_participant_comparison.csv",
+      "size_bytes": 1076,
+      "sha256": "bbc2fabb0edc56e68d3e081fe7e8ff908a482cd1ce44b36b2300869ce6393436"
+    },
+    "exp9_recording_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\exp9_recording_breakdown.csv",
+      "size_bytes": 2515,
+      "sha256": "0a63e54b788c6b98c14ae01a1218b8c928196a18d8d62df880a530620577fe49"
+    },
+    "exp9_activity_normalized.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\exp9_activity_normalized.csv",
+      "size_bytes": 363,
+      "sha256": "8efd8bd600cac7fefae5ea8bc2966803c0d7fa9cc68c4801d1c7a3de10957c42"
+    },
+    "exp9_bootstrap_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\exp9_bootstrap_results.csv",
+      "size_bytes": 394,
+      "sha256": "725f3cd17e1f924ce4a32f04ce074c842c791618620ef369a3ceaac2bf663a1f"
+    },
+    "exp9_leadtime_analysis.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\exp9_leadtime_analysis.csv",
+      "size_bytes": 163,
+      "sha256": "c0290fd5897098b64f0548e086d5d52c62053c207882a7dd8e678bf5054105f1"
+    },
+    "plot_exp9_paired_diff.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\plot_exp9_paired_diff.png",
+      "size_bytes": 73723,
+      "sha256": "abc7158feb82320681e0df9eea8b29f492ecf41b20a94f17fa78dd3988d0ceb3"
+    },
+    "plot_exp9_activity_normalized.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\runs\\20261201T172357Z_d16ea9\\plot_exp9_activity_normalized.png",
+      "size_bytes": 60633,
+      "sha256": "4a6e5ef530c1cad5f170a55ed296702be21379cec27d3ae2468e1d1b4d92be7a"
+    }
+  }
+}

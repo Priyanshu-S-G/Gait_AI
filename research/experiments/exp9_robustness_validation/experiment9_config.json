@@ -1,0 +1,12 @@
+{
+  "experiment": "Experiment 9: Robustness and Statistical Validation of Turning-Aware FoG Prediction",
+  "primary_comparison": {
+    "baseline": "Exp7_D_AccGyro_Turning_132",
+    "proposed": "Exp8_C_TwoStage_Hierarchical"
+  },
+  "dataset": "FoG-STAR",
+  "sensor": "ankleL 6-axis IMU (60 Hz)",
+  "stride_samples": 15,
+  "n_bootstrap": 1000,
+  "random_state": 42
+}

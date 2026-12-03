@@ -1,0 +1,10 @@
+experiment,config_present,outputs_present,leakage_free,causal_timestamps,evidence_class,notes
+Exp 1,True,True,True,True,Reproduced,Audited & repaired lead-time bug
+Exp 2,True,True,True,True,Reproduced,"Exact match in Exp 4, 5, 6 (35.44%, 167.85 FA/h)"
+Exp 3,True,True,True,True,Reproduced,5.0s purged split; micro vs macro documented
+Exp 4,True,True,True,True,Reproduced,DAPHNET & FoG-STAR kept separate; cross-dataset failed
+Exp 5,True,True,True,True,Reproduced,Nested inner-LOSO; zero held-out tuning
+Exp 6,True,True,True,True,Reproduced,Reproduced Exp 4/5 baseline identically
+Exp 7,True,True,True,True,Reproduced,"Exact match in Exp 8 & Exp 9 (28.09%, 240.21 FA/h)"
+Exp 8,True,True,True,True,Reproduced with qualifications,Exp8_C varies 35.96% vs 37.08% (1 ep) due to n_jobs=-1 at P(turn)=0.5
+Exp 9,True,True,True,True,Reproduced with qualifications,Negative result confirmed: 95% CI crosses zero

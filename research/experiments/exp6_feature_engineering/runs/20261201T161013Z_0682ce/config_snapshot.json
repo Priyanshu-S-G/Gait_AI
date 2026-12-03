@@ -1,0 +1,56 @@
+{
+  "experiment": "Experiment 6: Predictive Feature Engineering for Early FoG Prediction",
+  "random_state": 42,
+  "baseline": {
+    "dataset": "DAPHNET",
+    "sensor_location": "left_shank",
+    "channels": [
+      1,
+      2,
+      3
+    ],
+    "sampling_rate_hz": 64,
+    "window_sec": 0.5,
+    "window_samples": 32,
+    "stride_sec": 0.25,
+    "stride_samples": 16,
+    "horizon_sec": 3.0,
+    "horizon_samples": 192,
+    "expected_exp4_baseline": {
+      "eligible_episodes": 206,
+      "warned_episodes": 73,
+      "episode_sensitivity_pct": 35.44,
+      "lead_time_median_sec": 1.25,
+      "false_warnings_per_hour": 167.85
+    }
+  },
+  "feature_sets": [
+    "Baseline_18",
+    "Baseline_Plus_Frequency_42",
+    "Baseline_Plus_Temporal_27",
+    "Baseline_Plus_CrossAxis_30",
+    "Combined_All_63"
+  ],
+  "models": [
+    "RandomForest",
+    "ExtraTrees",
+    "LogisticRegression"
+  ],
+  "post_processing_modes": [
+    "single_window_1of1",
+    "causal_2of3"
+  ],
+  "operating_point_fa_caps": [
+    50.0,
+    20.0,
+    10.0
+  ],
+  "thresholds": [
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5
+  ]
+}

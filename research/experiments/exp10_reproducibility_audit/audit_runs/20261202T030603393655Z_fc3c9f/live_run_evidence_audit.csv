@@ -1,0 +1,10 @@
+experiment,source_code_exists,config_exists,historical_outputs_exist,runs_found,latest_run_id,latest_run_status,latest_completed_run_id,manifest_hashes_valid,manifest_inputs_valid,dataset_provenance_recorded,predictions_schema_valid,metrics_recomputed_from_predictions,recomputed_prediction_files,recomputed_summary,independent_reproduction_claimed,evidence_classification
+Exp 1,True,N/A (inline config),True,2,20261202T022525Z_79c5b0,completed,20261202T022525Z_79c5b0,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 2,True,N/A (inline config),True,1,20261202T022625Z_3fd369,completed,20261202T022625Z_3fd369,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 3,True,N/A (inline config),True,1,20261202T022827Z_e1b7cc,completed,20261202T022827Z_e1b7cc,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 4,True,True,True,1,20261202T023156Z_91d8a2,completed,20261202T023156Z_91d8a2,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 5,True,True,True,2,20261202T025644Z_ac7e07,completed,20261202T025644Z_ac7e07,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 6,True,True,True,2,20261202T030036Z_d0f2c7,completed,20261202T030036Z_d0f2c7,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid
+Exp 7,True,N/A (inline config),True,3,20261201T171804Z_62901f,completed,20261201T171804Z_62901f,True,True,True,Yes,Yes,D_AccGyro_Turning_132_RandomForest.csv,"D_AccGyro_Turning_132_RandomForest.csv: sens=28.09%, FA/hr=240.21",No,Run manifest valid & metrics recomputed from saved predictions
+Exp 8,True,True,True,2,20261201T171820Z_32c43f,completed,20261201T171820Z_32c43f,True,True,True,Yes,Yes,C_TwoStage_Hierarchical.csv,"C_TwoStage_Hierarchical.csv: sens=37.08%, FA/hr=291.23",No,Run manifest valid & metrics recomputed from saved predictions
+Exp 9,True,True,True,2,20261201T172357Z_d16ea9,completed,20261201T172357Z_d16ea9,True,True,True,No predictions,No,none,,No,Executed run manifest & output hashes valid

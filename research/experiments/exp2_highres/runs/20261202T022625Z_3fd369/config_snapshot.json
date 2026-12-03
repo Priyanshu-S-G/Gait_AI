@@ -1,0 +1,12 @@
+{
+  "sampling_rate_hz": 64,
+  "window_len_sec": 0.5,
+  "window_stride_sec": 0.25,
+  "horizons_sec": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "grouping_gap_sec": 0.0,
+  "random_state": 42
+}

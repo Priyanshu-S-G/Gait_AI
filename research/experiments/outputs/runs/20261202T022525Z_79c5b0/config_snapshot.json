@@ -1,0 +1,5 @@
+{
+  "sampling_rate_hz": 64,
+  "window_len_sec": 1.0,
+  "grouping_gap_sec": 0.0
+}

@@ -1,0 +1,17 @@
+{
+  "experiment_id": "Exp7_Gyro_Turning",
+  "run_id": "20261201T155943Z_68f4d2",
+  "status": "completed",
+  "updated_utc": "2026-12-01T16:02:59.839573+00:00",
+  "code_revision": "source-sha256:0b39eee5adc30066",
+  "entrypoint": "research.experiments.exp7_gyro_turning.exp7_evaluate",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\exp7_evaluate.py",
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "error": null
+}

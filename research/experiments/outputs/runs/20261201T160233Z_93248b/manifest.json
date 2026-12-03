@@ -1,0 +1,64 @@
+{
+  "experiment_id": "Exp1_DAPHNET_Baseline_FromSaved",
+  "run_id": "20261201T160233Z_93248b",
+  "created_utc": "2026-12-01T16:02:35.839247+00:00",
+  "code_revision": "source-sha256:0b39eee5adc30066",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "0b39eee5adc3006628484ff01ef087ae9ee51c70dd3d497b4aa72f776fa6e94c",
+    "short_id": "source-sha256:0b39eee5adc30066",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.prefog_baseline",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\prefog_baseline.py --from-saved",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "load_saved_predictions",
+    "event_evaluation",
+    "report_generation"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "mode": "from_saved",
+    "grouping_gap_sec": 0.0
+  },
+  "inputs": {
+    "loso_1s": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\initial_outputs\\loso_predictions_1s.csv",
+      "exists": true,
+      "size_bytes": 1192824,
+      "sha256": "1eed90b4a48ea2ec548a0e09fc1a1501bbb67460f1b8064ad93d918c2c44bd8d"
+    },
+    "loso_2s": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\initial_outputs\\loso_predictions_2s.csv",
+      "exists": true,
+      "size_bytes": 1201152,
+      "sha256": "2c604d4e7d31a6df7e57026186c57075322f36d0e6d57f20fc78dc6f5e74ee1a"
+    },
+    "source_json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\initial_outputs\\backup_pre_repair\\metrics_summary.json",
+      "exists": true,
+      "size_bytes": 21851,
+      "sha256": "a232afded7e72873208fe14ac8934749ff956103fc282f0e3a0724a2a62d2cac"
+    }
+  },
+  "outputs": {
+    "metrics_summary.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\outputs\\runs\\20261201T160233Z_93248b\\metrics_summary.json",
+      "size_bytes": 47147,
+      "sha256": "e39cb078285e823a56656ee5c1da362beb73b1c20a989d83efa15487af02ca27"
+    },
+    "prefog_experiment_report.md": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\outputs\\runs\\20261201T160233Z_93248b\\prefog_experiment_report.md",
+      "size_bytes": 15901,
+      "sha256": "294587b6c4c011b586e3297db6eb363582478840d8602ebca9fa2d8cb2a242cc"
+    }
+  }
+}

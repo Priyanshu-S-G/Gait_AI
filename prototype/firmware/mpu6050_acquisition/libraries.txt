@@ -1,0 +1,2 @@
+# No external libraries needed for mpu6050_acquisition.
+# Wire.h is built into the Arduino-ESP32 core.

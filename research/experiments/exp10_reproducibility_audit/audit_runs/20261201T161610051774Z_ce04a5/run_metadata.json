@@ -1,0 +1,22 @@
+{
+  "audit": "Exp10 artifact and live-run evidence audit",
+  "created_utc": "2026-12-01T16:16:12.828548+00:00",
+  "code_revision": "source-sha256:06489e227192eed1",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "06489e227192eed149348245b8bae7ce0bc97ae6231930dc8e9caba67f21a809",
+    "short_id": "source-sha256:06489e227192eed1",
+    "file_count": 45
+  },
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "pandas": "3.0.6",
+  "metrics_recomputed_from_saved_predictions": true,
+  "models_retrained": false,
+  "output_artifacts": {
+    "artifact_manifest.csv": "cbeb9470d53a1aa8968bd06432c4f8c0dc21dc8ea553f3eb3c0ed34d9ae8e414",
+    "evidence_matrix.csv": "49e746280f3207099b9b386c563738c8c351cbd160785ba9bbf33e0b699428cb",
+    "historical_master_table_copy.csv": "adcc4baed63fb053f9e3aeb876b2c13f9e5c1e3912ba574d85d117974541100d",
+    "live_run_evidence_audit.csv": "900806cbaeed3acc1435451bb0289edf0daae6bacdf7ffabeda8af0363ba93a1"
+  }
+}

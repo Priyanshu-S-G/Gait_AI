@@ -1,0 +1,1574 @@
+{
+  "metadata": {
+    "dataset": "DAPHNET Freezing of Gait Benchmark",
+    "sampling_rate_hz": 64,
+    "channels": [
+      "ankle_forward",
+      "ankle_vertical",
+      "ankle_lateral"
+    ],
+    "window_length_sec": 1.0,
+    "manifestors": [
+      "S01",
+      "S02",
+      "S03",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "excluded_non_manifestors": [
+      "S04",
+      "S10"
+    ]
+  },
+  "audit": {
+    "S01": {
+      "subject": "S01",
+      "total_samples": 204082,
+      "unannotated_samples": 82479,
+      "normal_samples": 114909,
+      "fog_samples": 6694,
+      "fog_episodes": 23,
+      "usable_1s_episodes": 23,
+      "usable_2s_episodes": 23,
+      "files": [
+        "S01R01.txt",
+        "S01R02.txt"
+      ]
+    },
+    "S02": {
+      "subject": "S02",
+      "total_samples": 162206,
+      "unannotated_samples": 71644,
+      "normal_samples": 78953,
+      "fog_samples": 11609,
+      "fog_episodes": 24,
+      "usable_1s_episodes": 24,
+      "usable_2s_episodes": 22,
+      "files": [
+        "S02R01.txt",
+        "S02R02.txt"
+      ]
+    },
+    "S03": {
+      "subject": "S03",
+      "total_samples": 253233,
+      "unannotated_samples": 124589,
+      "normal_samples": 110304,
+      "fog_samples": 18340,
+      "fog_episodes": 49,
+      "usable_1s_episodes": 48,
+      "usable_2s_episodes": 43,
+      "files": [
+        "S03R01.txt",
+        "S03R02.txt",
+        "S03R03.txt"
+      ]
+    },
+    "S04": {
+      "subject": "S04",
+      "total_samples": 195737,
+      "unannotated_samples": 63255,
+      "normal_samples": 132482,
+      "fog_samples": 0,
+      "fog_episodes": 0,
+      "usable_1s_episodes": 0,
+      "usable_2s_episodes": 0,
+      "files": [
+        "S04R01.txt"
+      ]
+    },
+    "S05": {
+      "subject": "S05",
+      "total_samples": 210632,
+      "unannotated_samples": 76866,
+      "normal_samples": 103396,
+      "fog_samples": 30370,
+      "fog_episodes": 66,
+      "usable_1s_episodes": 66,
+      "usable_2s_episodes": 60,
+      "files": [
+        "S05R01.txt",
+        "S05R02.txt"
+      ]
+    },
+    "S06": {
+      "subject": "S06",
+      "total_samples": 219934,
+      "unannotated_samples": 92569,
+      "normal_samples": 118952,
+      "fog_samples": 8413,
+      "fog_episodes": 10,
+      "usable_1s_episodes": 10,
+      "usable_2s_episodes": 10,
+      "files": [
+        "S06R01.txt",
+        "S06R02.txt"
+      ]
+    },
+    "S07": {
+      "subject": "S07",
+      "total_samples": 169860,
+      "unannotated_samples": 66818,
+      "normal_samples": 97829,
+      "fog_samples": 5213,
+      "fog_episodes": 24,
+      "usable_1s_episodes": 24,
+      "usable_2s_episodes": 24,
+      "files": [
+        "S07R01.txt",
+        "S07R02.txt"
+      ]
+    },
+    "S08": {
+      "subject": "S08",
+      "total_samples": 136589,
+      "unannotated_samples": 87305,
+      "normal_samples": 36425,
+      "fog_samples": 12859,
+      "fog_episodes": 14,
+      "usable_1s_episodes": 14,
+      "usable_2s_episodes": 14,
+      "files": [
+        "S08R01.txt"
+      ]
+    },
+    "S09": {
+      "subject": "S09",
+      "total_samples": 172311,
+      "unannotated_samples": 60946,
+      "normal_samples": 94078,
+      "fog_samples": 17287,
+      "fog_episodes": 27,
+      "usable_1s_episodes": 27,
+      "usable_2s_episodes": 27,
+      "files": [
+        "S09R01.txt"
+      ]
+    },
+    "S10": {
+      "subject": "S10",
+      "total_samples": 193303,
+      "unannotated_samples": 50581,
+      "normal_samples": 142722,
+      "fog_samples": 0,
+      "fog_episodes": 0,
+      "usable_1s_episodes": 0,
+      "usable_2s_episodes": 0,
+      "files": [
+        "S10R01.txt"
+      ]
+    }
+  },
+  "results_1s": {
+    "window_counts": {
+      "Non-FoG (0)": 11433,
+      "Pre-FoG (1)": 236,
+      "FoG (2)": 1617,
+      "Total": 13286
+    },
+    "usable_episodes": 236,
+    "dropped_episodes": 1,
+    "drop_reasons": {
+      "overlaps_prior_fog": 1,
+      "overlaps_label_zero_or_start": 0
+    },
+    "loso": {
+      "protocol": "Leave-One-Subject-Out (LOSO)",
+      "horizon": "1.0s Horizon",
+      "overall_confusion_matrix": [
+        [
+          9351,
+          51,
+          2031
+        ],
+        [
+          113,
+          4,
+          119
+        ],
+        [
+          816,
+          4,
+          797
+        ]
+      ],
+      "macro_f1": 0.4125669996466786,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.9096303501945525,
+          "recall": 0.817895565468381,
+          "f1_score": 0.8613273154331507,
+          "support": 11433
+        },
+        "Pre-FoG": {
+          "precision": 0.06779661016949153,
+          "recall": 0.01694915254237288,
+          "f1_score": 0.02711864406779661,
+          "support": 236
+        },
+        "FoG": {
+          "precision": 0.2704445198506956,
+          "recall": 0.49288806431663573,
+          "f1_score": 0.34925503943908853,
+          "support": 1617
+        }
+      },
+      "fold_summaries": [
+        {
+          "subject": "S01",
+          "test_windows": 1880,
+          "support_nonfog": 1762,
+          "support_prefog": 23,
+          "support_fog": 95,
+          "macro_f1": 0.2948088506732544,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.8526315789473684,
+          "confusion_matrix": [
+            [
+              984,
+              33,
+              745
+            ],
+            [
+              3,
+              0,
+              20
+            ],
+            [
+              14,
+              0,
+              81
+            ]
+          ]
+        },
+        {
+          "subject": "S02",
+          "test_windows": 1393,
+          "support_nonfog": 1198,
+          "support_prefog": 24,
+          "support_fog": 171,
+          "macro_f1": 0.5314708532792909,
+          "prefog_precision": 0.3333333333333333,
+          "prefog_recall": 0.041666666666666664,
+          "prefog_f1": 0.07407407407407407,
+          "fog_recall": 0.695906432748538,
+          "confusion_matrix": [
+            [
+              1094,
+              0,
+              104
+            ],
+            [
+              15,
+              1,
+              8
+            ],
+            [
+              50,
+              2,
+              119
+            ]
+          ]
+        },
+        {
+          "subject": "S03",
+          "test_windows": 1962,
+          "support_nonfog": 1651,
+          "support_prefog": 48,
+          "support_fog": 263,
+          "macro_f1": 0.49307646441923786,
+          "prefog_precision": 0.2,
+          "prefog_recall": 0.041666666666666664,
+          "prefog_f1": 0.06896551724137931,
+          "fog_recall": 0.7376425855513308,
+          "confusion_matrix": [
+            [
+              1388,
+              7,
+              256
+            ],
+            [
+              14,
+              2,
+              32
+            ],
+            [
+              68,
+              1,
+              194
+            ]
+          ]
+        },
+        {
+          "subject": "S05",
+          "test_windows": 2021,
+          "support_nonfog": 1515,
+          "support_prefog": 66,
+          "support_fog": 440,
+          "macro_f1": 0.40815059451595315,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.275,
+          "confusion_matrix": [
+            [
+              1422,
+              5,
+              88
+            ],
+            [
+              51,
+              0,
+              15
+            ],
+            [
+              319,
+              0,
+              121
+            ]
+          ]
+        },
+        {
+          "subject": "S06",
+          "test_windows": 1979,
+          "support_nonfog": 1843,
+          "support_prefog": 10,
+          "support_fog": 126,
+          "macro_f1": 0.42848685765346284,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.5,
+          "confusion_matrix": [
+            [
+              1676,
+              1,
+              166
+            ],
+            [
+              6,
+              0,
+              4
+            ],
+            [
+              62,
+              1,
+              63
+            ]
+          ]
+        },
+        {
+          "subject": "S07",
+          "test_windows": 1587,
+          "support_nonfog": 1492,
+          "support_prefog": 24,
+          "support_fog": 71,
+          "macro_f1": 0.3422400450774234,
+          "prefog_precision": 0.2,
+          "prefog_recall": 0.041666666666666664,
+          "prefog_f1": 0.06896551724137931,
+          "fog_recall": 0.6056338028169014,
+          "confusion_matrix": [
+            [
+              1038,
+              4,
+              450
+            ],
+            [
+              5,
+              1,
+              18
+            ],
+            [
+              28,
+              0,
+              43
+            ]
+          ]
+        },
+        {
+          "subject": "S08",
+          "test_windows": 756,
+          "support_nonfog": 546,
+          "support_prefog": 14,
+          "support_fog": 196,
+          "macro_f1": 0.3422716002887362,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.2653061224489796,
+          "confusion_matrix": [
+            [
+              421,
+              0,
+              125
+            ],
+            [
+              7,
+              0,
+              7
+            ],
+            [
+              144,
+              0,
+              52
+            ]
+          ]
+        },
+        {
+          "subject": "S09",
+          "test_windows": 1708,
+          "support_nonfog": 1426,
+          "support_prefog": 27,
+          "support_fog": 255,
+          "macro_f1": 0.4739673811028615,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.48627450980392156,
+          "confusion_matrix": [
+            [
+              1328,
+              1,
+              97
+            ],
+            [
+              12,
+              0,
+              15
+            ],
+            [
+              131,
+              0,
+              124
+            ]
+          ]
+        }
+      ]
+    },
+    "holdout": {
+      "protocol": "Fixed Participant Hold-out (Train: S01, S02, S03, S05, S06, S07 | Test: S08, S09)",
+      "horizon": "1.0s Horizon",
+      "train_windows": 10822,
+      "test_windows": 2464,
+      "confusion_matrix": [
+        [
+          1739,
+          1,
+          232
+        ],
+        [
+          18,
+          1,
+          22
+        ],
+        [
+          261,
+          1,
+          189
+        ]
+      ],
+      "macro_f1": 0.44665084513194725,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.8617443012884044,
+          "recall": 0.8818458417849898,
+          "f1_score": 0.8716791979949875,
+          "support": 1972
+        },
+        "Pre-FoG": {
+          "precision": 0.3333333333333333,
+          "recall": 0.024390243902439025,
+          "f1_score": 0.045454545454545456,
+          "support": 41
+        },
+        "FoG": {
+          "precision": 0.42663656884875845,
+          "recall": 0.4190687361419069,
+          "f1_score": 0.4228187919463087,
+          "support": 451
+        }
+      },
+      "event_evaluation": {
+        "horizon_sec": 1.0,
+        "grouping_gap_sec": 0.0,
+        "total_evaluated_episodes": 41,
+        "successfully_warned_episodes": 0,
+        "onset_coincident_only_episodes": 1,
+        "missed_episodes": 41,
+        "episode_warning_sensitivity_pct": 0.0,
+        "lead_times_sec": [],
+        "lead_time_mean_sec": null,
+        "lead_time_median_sec": null,
+        "lead_time_min_sec": null,
+        "lead_time_max_sec": null,
+        "legacy_buggy_warned_episodes": 1,
+        "legacy_buggy_sensitivity_pct": 2.44,
+        "legacy_buggy_lead_times_sec": [
+          1.0
+        ],
+        "raw_false_alarm_windows": 1,
+        "grouped_false_warning_events": 1,
+        "active_fog_predicted_as_prefog_windows": 1,
+        "total_nonfog_walking_sec": 1972.0,
+        "total_nonfog_walking_hours": 0.5478,
+        "false_warnings_per_hour": 1.83,
+        "false_warnings_per_minute": 0.03,
+        "warned_episode_ids": [],
+        "onset_coincident_episode_ids": [
+          "S09R01_EP009"
+        ],
+        "per_participant": [
+          {
+            "participant_id": "S08",
+            "horizon_sec": 1.0,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 546.0,
+            "nonfog_walking_hours": 0.1517,
+            "raw_false_alarm_windows": 0,
+            "grouped_false_warning_events": 0,
+            "false_warnings_per_hour": 0.0,
+            "window_support_nonfog": 546,
+            "window_support_prefog": 14,
+            "window_support_fog": 196,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2857,
+            "window_fog_recall": 0.2959,
+            "window_fog_f1": 0.2907,
+            "window_macro_f1": 0.3444
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 1.0,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 27,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1426.0,
+            "nonfog_walking_hours": 0.3961,
+            "raw_false_alarm_windows": 1,
+            "grouped_false_warning_events": 1,
+            "false_warnings_per_hour": 2.52,
+            "window_support_nonfog": 1426,
+            "window_support_prefog": 27,
+            "window_support_fog": 255,
+            "window_prefog_precision": 0.3333,
+            "window_prefog_recall": 0.037,
+            "window_prefog_f1": 0.0667,
+            "window_fog_precision": 0.5458,
+            "window_fog_recall": 0.5137,
+            "window_fog_f1": 0.5293,
+            "window_macro_f1": 0.5056
+          }
+        ]
+      }
+    },
+    "event_evaluation": {
+      "horizon_sec": 1.0,
+      "grouping_gap_sec": 0.0,
+      "total_evaluated_episodes": 236,
+      "successfully_warned_episodes": 0,
+      "onset_coincident_only_episodes": 4,
+      "missed_episodes": 236,
+      "episode_warning_sensitivity_pct": 0.0,
+      "lead_times_sec": [],
+      "lead_time_mean_sec": null,
+      "lead_time_median_sec": null,
+      "lead_time_min_sec": null,
+      "lead_time_max_sec": null,
+      "legacy_buggy_warned_episodes": 4,
+      "legacy_buggy_sensitivity_pct": 1.69,
+      "legacy_buggy_lead_times_sec": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_false_alarm_windows": 51,
+      "grouped_false_warning_events": 48,
+      "active_fog_predicted_as_prefog_windows": 4,
+      "total_nonfog_walking_sec": 11433.0,
+      "total_nonfog_walking_hours": 3.1758,
+      "false_warnings_per_hour": 15.11,
+      "false_warnings_per_minute": 0.25,
+      "warned_episode_ids": [],
+      "onset_coincident_episode_ids": [
+        "S02R02_EP005",
+        "S03R01_EP025",
+        "S03R01_EP028",
+        "S07R02_EP007"
+      ],
+      "per_participant": [
+        {
+          "participant_id": "S01",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 23,
+          "eligible_prefog_episodes": 23,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 23,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1762.0,
+          "nonfog_walking_hours": 0.4894,
+          "raw_false_alarm_windows": 33,
+          "grouped_false_warning_events": 30,
+          "false_warnings_per_hour": 61.29,
+          "window_support_nonfog": 1762,
+          "window_support_prefog": 23,
+          "window_support_fog": 95,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.0957,
+          "window_fog_recall": 0.8526,
+          "window_fog_f1": 0.1722,
+          "window_macro_f1": 0.2948
+        },
+        {
+          "participant_id": "S02",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 24,
+          "eligible_prefog_episodes": 24,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 1,
+          "episodes_missed": 24,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1198.0,
+          "nonfog_walking_hours": 0.3328,
+          "raw_false_alarm_windows": 0,
+          "grouped_false_warning_events": 0,
+          "false_warnings_per_hour": 0.0,
+          "window_support_nonfog": 1198,
+          "window_support_prefog": 24,
+          "window_support_fog": 171,
+          "window_prefog_precision": 0.3333,
+          "window_prefog_recall": 0.0417,
+          "window_prefog_f1": 0.0741,
+          "window_fog_precision": 0.5152,
+          "window_fog_recall": 0.6959,
+          "window_fog_f1": 0.592,
+          "window_macro_f1": 0.5315
+        },
+        {
+          "participant_id": "S03",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 49,
+          "eligible_prefog_episodes": 48,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 2,
+          "episodes_missed": 48,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1651.0,
+          "nonfog_walking_hours": 0.4586,
+          "raw_false_alarm_windows": 7,
+          "grouped_false_warning_events": 7,
+          "false_warnings_per_hour": 15.26,
+          "window_support_nonfog": 1651,
+          "window_support_prefog": 48,
+          "window_support_fog": 263,
+          "window_prefog_precision": 0.2,
+          "window_prefog_recall": 0.0417,
+          "window_prefog_f1": 0.069,
+          "window_fog_precision": 0.4025,
+          "window_fog_recall": 0.7376,
+          "window_fog_f1": 0.5208,
+          "window_macro_f1": 0.4931
+        },
+        {
+          "participant_id": "S05",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 66,
+          "eligible_prefog_episodes": 66,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 66,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1515.0,
+          "nonfog_walking_hours": 0.4208,
+          "raw_false_alarm_windows": 5,
+          "grouped_false_warning_events": 5,
+          "false_warnings_per_hour": 11.88,
+          "window_support_nonfog": 1515,
+          "window_support_prefog": 66,
+          "window_support_fog": 440,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.5402,
+          "window_fog_recall": 0.275,
+          "window_fog_f1": 0.3645,
+          "window_macro_f1": 0.4082
+        },
+        {
+          "participant_id": "S06",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 10,
+          "eligible_prefog_episodes": 10,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 10,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1843.0,
+          "nonfog_walking_hours": 0.5119,
+          "raw_false_alarm_windows": 1,
+          "grouped_false_warning_events": 1,
+          "false_warnings_per_hour": 1.95,
+          "window_support_nonfog": 1843,
+          "window_support_prefog": 10,
+          "window_support_fog": 126,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.2704,
+          "window_fog_recall": 0.5,
+          "window_fog_f1": 0.351,
+          "window_macro_f1": 0.4285
+        },
+        {
+          "participant_id": "S07",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 24,
+          "eligible_prefog_episodes": 24,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 1,
+          "episodes_missed": 24,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1492.0,
+          "nonfog_walking_hours": 0.4144,
+          "raw_false_alarm_windows": 4,
+          "grouped_false_warning_events": 4,
+          "false_warnings_per_hour": 9.65,
+          "window_support_nonfog": 1492,
+          "window_support_prefog": 24,
+          "window_support_fog": 71,
+          "window_prefog_precision": 0.2,
+          "window_prefog_recall": 0.0417,
+          "window_prefog_f1": 0.069,
+          "window_fog_precision": 0.0841,
+          "window_fog_recall": 0.6056,
+          "window_fog_f1": 0.1478,
+          "window_macro_f1": 0.3422
+        },
+        {
+          "participant_id": "S08",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 14,
+          "eligible_prefog_episodes": 14,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 14,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 546.0,
+          "nonfog_walking_hours": 0.1517,
+          "raw_false_alarm_windows": 0,
+          "grouped_false_warning_events": 0,
+          "false_warnings_per_hour": 0.0,
+          "window_support_nonfog": 546,
+          "window_support_prefog": 14,
+          "window_support_fog": 196,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.2826,
+          "window_fog_recall": 0.2653,
+          "window_fog_f1": 0.2737,
+          "window_macro_f1": 0.3423
+        },
+        {
+          "participant_id": "S09",
+          "horizon_sec": 1.0,
+          "total_fog_episodes": 27,
+          "eligible_prefog_episodes": 27,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 27,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1426.0,
+          "nonfog_walking_hours": 0.3961,
+          "raw_false_alarm_windows": 1,
+          "grouped_false_warning_events": 1,
+          "false_warnings_per_hour": 2.52,
+          "window_support_nonfog": 1426,
+          "window_support_prefog": 27,
+          "window_support_fog": 255,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.5254,
+          "window_fog_recall": 0.4863,
+          "window_fog_f1": 0.5051,
+          "window_macro_f1": 0.474
+        }
+      ]
+    }
+  },
+  "results_2s": {
+    "window_counts": {
+      "Non-FoG (0)": 11210,
+      "Pre-FoG (1)": 446,
+      "FoG (2)": 1617,
+      "Total": 13273
+    },
+    "usable_episodes": 223,
+    "dropped_episodes": 14,
+    "drop_reasons": {
+      "overlaps_prior_fog": 14,
+      "overlaps_label_zero_or_start": 0
+    },
+    "loso": {
+      "protocol": "Leave-One-Subject-Out (LOSO)",
+      "horizon": "2.0s Horizon",
+      "overall_confusion_matrix": [
+        [
+          9091,
+          119,
+          2000
+        ],
+        [
+          206,
+          11,
+          229
+        ],
+        [
+          762,
+          44,
+          811
+        ]
+      ],
+      "macro_f1": 0.41287864937223434,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.9037677701560791,
+          "recall": 0.8109723461195362,
+          "f1_score": 0.8548591847289483,
+          "support": 11210
+        },
+        "Pre-FoG": {
+          "precision": 0.06321839080459771,
+          "recall": 0.02466367713004484,
+          "f1_score": 0.035483870967741936,
+          "support": 446
+        },
+        "FoG": {
+          "precision": 0.2667763157894737,
+          "recall": 0.5015460729746444,
+          "f1_score": 0.3482928924200129,
+          "support": 1617
+        }
+      },
+      "fold_summaries": [
+        {
+          "subject": "S01",
+          "test_windows": 1880,
+          "support_nonfog": 1739,
+          "support_prefog": 46,
+          "support_fog": 95,
+          "macro_f1": 0.2715076089778623,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.8842105263157894,
+          "confusion_matrix": [
+            [
+              858,
+              35,
+              846
+            ],
+            [
+              3,
+              0,
+              43
+            ],
+            [
+              11,
+              0,
+              84
+            ]
+          ]
+        },
+        {
+          "subject": "S02",
+          "test_windows": 1391,
+          "support_nonfog": 1176,
+          "support_prefog": 44,
+          "support_fog": 171,
+          "macro_f1": 0.5248143696795203,
+          "prefog_precision": 0.11764705882352941,
+          "prefog_recall": 0.045454545454545456,
+          "prefog_f1": 0.06557377049180328,
+          "fog_recall": 0.6783625730994152,
+          "confusion_matrix": [
+            [
+              1073,
+              5,
+              98
+            ],
+            [
+              31,
+              2,
+              11
+            ],
+            [
+              45,
+              10,
+              116
+            ]
+          ]
+        },
+        {
+          "subject": "S03",
+          "test_windows": 1957,
+          "support_nonfog": 1608,
+          "support_prefog": 86,
+          "support_fog": 263,
+          "macro_f1": 0.48584174745122793,
+          "prefog_precision": 0.045454545454545456,
+          "prefog_recall": 0.011627906976744186,
+          "prefog_f1": 0.018518518518518517,
+          "fog_recall": 0.7604562737642585,
+          "confusion_matrix": [
+            [
+              1376,
+              18,
+              214
+            ],
+            [
+              24,
+              1,
+              61
+            ],
+            [
+              60,
+              3,
+              200
+            ]
+          ]
+        },
+        {
+          "subject": "S05",
+          "test_windows": 2015,
+          "support_nonfog": 1455,
+          "support_prefog": 120,
+          "support_fog": 440,
+          "macro_f1": 0.4284940722060783,
+          "prefog_precision": 0.09523809523809523,
+          "prefog_recall": 0.016666666666666666,
+          "prefog_f1": 0.028368794326241134,
+          "fog_recall": 0.325,
+          "confusion_matrix": [
+            [
+              1355,
+              16,
+              84
+            ],
+            [
+              81,
+              2,
+              37
+            ],
+            [
+              294,
+              3,
+              143
+            ]
+          ]
+        },
+        {
+          "subject": "S06",
+          "test_windows": 1979,
+          "support_nonfog": 1833,
+          "support_prefog": 20,
+          "support_fog": 126,
+          "macro_f1": 0.4357910974389518,
+          "prefog_precision": 0.029411764705882353,
+          "prefog_recall": 0.05,
+          "prefog_f1": 0.037037037037037035,
+          "fog_recall": 0.5317460317460317,
+          "confusion_matrix": [
+            [
+              1625,
+              24,
+              184
+            ],
+            [
+              9,
+              1,
+              10
+            ],
+            [
+              50,
+              9,
+              67
+            ]
+          ]
+        },
+        {
+          "subject": "S07",
+          "test_windows": 1587,
+          "support_nonfog": 1468,
+          "support_prefog": 48,
+          "support_fog": 71,
+          "macro_f1": 0.33191918083410304,
+          "prefog_precision": 0.08333333333333333,
+          "prefog_recall": 0.020833333333333332,
+          "prefog_f1": 0.03333333333333333,
+          "fog_recall": 0.6056338028169014,
+          "confusion_matrix": [
+            [
+              1032,
+              8,
+              428
+            ],
+            [
+              15,
+              1,
+              32
+            ],
+            [
+              25,
+              3,
+              43
+            ]
+          ]
+        },
+        {
+          "subject": "S08",
+          "test_windows": 756,
+          "support_nonfog": 532,
+          "support_prefog": 28,
+          "support_fog": 196,
+          "macro_f1": 0.3509423213682759,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.19387755102040816,
+          "confusion_matrix": [
+            [
+              472,
+              3,
+              57
+            ],
+            [
+              20,
+              0,
+              8
+            ],
+            [
+              158,
+              0,
+              38
+            ]
+          ]
+        },
+        {
+          "subject": "S09",
+          "test_windows": 1708,
+          "support_nonfog": 1399,
+          "support_prefog": 54,
+          "support_fog": 255,
+          "macro_f1": 0.4997357268157759,
+          "prefog_precision": 0.13333333333333333,
+          "prefog_recall": 0.07407407407407407,
+          "prefog_f1": 0.09523809523809523,
+          "fog_recall": 0.47058823529411764,
+          "confusion_matrix": [
+            [
+              1300,
+              10,
+              89
+            ],
+            [
+              23,
+              4,
+              27
+            ],
+            [
+              119,
+              16,
+              120
+            ]
+          ]
+        }
+      ]
+    },
+    "holdout": {
+      "protocol": "Fixed Participant Hold-out (Train: S01, S02, S03, S05, S06, S07 | Test: S08, S09)",
+      "horizon": "2.0s Horizon",
+      "train_windows": 10809,
+      "test_windows": 2464,
+      "confusion_matrix": [
+        [
+          1749,
+          9,
+          173
+        ],
+        [
+          40,
+          4,
+          38
+        ],
+        [
+          279,
+          11,
+          161
+        ]
+      ],
+      "macro_f1": 0.44714729887222027,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.8457446808510638,
+          "recall": 0.905748316934231,
+          "f1_score": 0.8747186796699175,
+          "support": 1931
+        },
+        "Pre-FoG": {
+          "precision": 0.16666666666666666,
+          "recall": 0.04878048780487805,
+          "f1_score": 0.07547169811320754,
+          "support": 82
+        },
+        "FoG": {
+          "precision": 0.4327956989247312,
+          "recall": 0.35698447893569846,
+          "f1_score": 0.39125151883353587,
+          "support": 451
+        }
+      },
+      "event_evaluation": {
+        "horizon_sec": 2.0,
+        "grouping_gap_sec": 0.0,
+        "total_evaluated_episodes": 41,
+        "successfully_warned_episodes": 1,
+        "onset_coincident_only_episodes": 3,
+        "missed_episodes": 40,
+        "episode_warning_sensitivity_pct": 2.44,
+        "lead_times_sec": [
+          1.0
+        ],
+        "lead_time_mean_sec": 1.0,
+        "lead_time_median_sec": 1.0,
+        "lead_time_min_sec": 1.0,
+        "lead_time_max_sec": 1.0,
+        "legacy_buggy_warned_episodes": 4,
+        "legacy_buggy_sensitivity_pct": 9.76,
+        "legacy_buggy_lead_times_sec": [
+          1.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "raw_false_alarm_windows": 9,
+        "grouped_false_warning_events": 9,
+        "active_fog_predicted_as_prefog_windows": 11,
+        "total_nonfog_walking_sec": 1931.0,
+        "total_nonfog_walking_hours": 0.5364,
+        "false_warnings_per_hour": 16.78,
+        "false_warnings_per_minute": 0.28,
+        "warned_episode_ids": [
+          "S09R01_EP022"
+        ],
+        "onset_coincident_episode_ids": [
+          "S09R01_EP009",
+          "S09R01_EP019",
+          "S09R01_EP020"
+        ],
+        "per_participant": [
+          {
+            "participant_id": "S08",
+            "horizon_sec": 2.0,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 532.0,
+            "nonfog_walking_hours": 0.1478,
+            "raw_false_alarm_windows": 1,
+            "grouped_false_warning_events": 1,
+            "false_warnings_per_hour": 6.77,
+            "window_support_nonfog": 532,
+            "window_support_prefog": 28,
+            "window_support_fog": 196,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.3043,
+            "window_fog_recall": 0.2143,
+            "window_fog_f1": 0.2515,
+            "window_macro_f1": 0.3426
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 2.0,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 1,
+            "episodes_onset_coincident": 3,
+            "episodes_missed": 26,
+            "episode_warning_sensitivity_pct": 3.7,
+            "lead_time_median_sec": 1.0,
+            "lead_time_mean_sec": 1.0,
+            "lead_times_sec": [
+              1.0
+            ],
+            "nonfog_walking_sec": 1399.0,
+            "nonfog_walking_hours": 0.3886,
+            "raw_false_alarm_windows": 8,
+            "grouped_false_warning_events": 8,
+            "false_warnings_per_hour": 20.59,
+            "window_support_nonfog": 1399,
+            "window_support_prefog": 54,
+            "window_support_fog": 255,
+            "window_prefog_precision": 0.1739,
+            "window_prefog_recall": 0.0741,
+            "window_prefog_f1": 0.1039,
+            "window_fog_precision": 0.5085,
+            "window_fog_recall": 0.4667,
+            "window_fog_f1": 0.4867,
+            "window_macro_f1": 0.5017
+          }
+        ]
+      }
+    },
+    "event_evaluation": {
+      "horizon_sec": 2.0,
+      "grouping_gap_sec": 0.0,
+      "total_evaluated_episodes": 223,
+      "successfully_warned_episodes": 5,
+      "onset_coincident_only_episodes": 6,
+      "missed_episodes": 218,
+      "episode_warning_sensitivity_pct": 2.24,
+      "lead_times_sec": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "lead_time_mean_sec": 1.0,
+      "lead_time_median_sec": 1.0,
+      "lead_time_min_sec": 1.0,
+      "lead_time_max_sec": 1.0,
+      "legacy_buggy_warned_episodes": 11,
+      "legacy_buggy_sensitivity_pct": 4.93,
+      "legacy_buggy_lead_times_sec": [
+        1.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "raw_false_alarm_windows": 119,
+      "grouped_false_warning_events": 111,
+      "active_fog_predicted_as_prefog_windows": 44,
+      "total_nonfog_walking_sec": 11210.0,
+      "total_nonfog_walking_hours": 3.1139,
+      "false_warnings_per_hour": 35.65,
+      "false_warnings_per_minute": 0.59,
+      "warned_episode_ids": [
+        "S02R02_EP003",
+        "S03R01_EP001",
+        "S05R02_EP010",
+        "S05R02_EP020",
+        "S09R01_EP022"
+      ],
+      "onset_coincident_episode_ids": [
+        "S02R01_EP009",
+        "S06R01_EP001",
+        "S07R02_EP007",
+        "S09R01_EP009",
+        "S09R01_EP014",
+        "S09R01_EP020"
+      ],
+      "per_participant": [
+        {
+          "participant_id": "S01",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 23,
+          "eligible_prefog_episodes": 23,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 23,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1739.0,
+          "nonfog_walking_hours": 0.4831,
+          "raw_false_alarm_windows": 35,
+          "grouped_false_warning_events": 33,
+          "false_warnings_per_hour": 68.32,
+          "window_support_nonfog": 1739,
+          "window_support_prefog": 46,
+          "window_support_fog": 95,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.0863,
+          "window_fog_recall": 0.8842,
+          "window_fog_f1": 0.1573,
+          "window_macro_f1": 0.2715
+        },
+        {
+          "participant_id": "S02",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 24,
+          "eligible_prefog_episodes": 22,
+          "episodes_warned": 1,
+          "episodes_onset_coincident": 1,
+          "episodes_missed": 21,
+          "episode_warning_sensitivity_pct": 4.55,
+          "lead_time_median_sec": 1.0,
+          "lead_time_mean_sec": 1.0,
+          "lead_times_sec": [
+            1.0
+          ],
+          "nonfog_walking_sec": 1176.0,
+          "nonfog_walking_hours": 0.3267,
+          "raw_false_alarm_windows": 5,
+          "grouped_false_warning_events": 5,
+          "false_warnings_per_hour": 15.31,
+          "window_support_nonfog": 1176,
+          "window_support_prefog": 44,
+          "window_support_fog": 171,
+          "window_prefog_precision": 0.1176,
+          "window_prefog_recall": 0.0455,
+          "window_prefog_f1": 0.0656,
+          "window_fog_precision": 0.5156,
+          "window_fog_recall": 0.6784,
+          "window_fog_f1": 0.5859,
+          "window_macro_f1": 0.5248
+        },
+        {
+          "participant_id": "S03",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 49,
+          "eligible_prefog_episodes": 43,
+          "episodes_warned": 1,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 42,
+          "episode_warning_sensitivity_pct": 2.33,
+          "lead_time_median_sec": 1.0,
+          "lead_time_mean_sec": 1.0,
+          "lead_times_sec": [
+            1.0
+          ],
+          "nonfog_walking_sec": 1608.0,
+          "nonfog_walking_hours": 0.4467,
+          "raw_false_alarm_windows": 18,
+          "grouped_false_warning_events": 17,
+          "false_warnings_per_hour": 38.06,
+          "window_support_nonfog": 1608,
+          "window_support_prefog": 86,
+          "window_support_fog": 263,
+          "window_prefog_precision": 0.0455,
+          "window_prefog_recall": 0.0116,
+          "window_prefog_f1": 0.0185,
+          "window_fog_precision": 0.4211,
+          "window_fog_recall": 0.7605,
+          "window_fog_f1": 0.542,
+          "window_macro_f1": 0.4858
+        },
+        {
+          "participant_id": "S05",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 66,
+          "eligible_prefog_episodes": 60,
+          "episodes_warned": 2,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 58,
+          "episode_warning_sensitivity_pct": 3.33,
+          "lead_time_median_sec": 1.0,
+          "lead_time_mean_sec": 1.0,
+          "lead_times_sec": [
+            1.0,
+            1.0
+          ],
+          "nonfog_walking_sec": 1455.0,
+          "nonfog_walking_hours": 0.4042,
+          "raw_false_alarm_windows": 16,
+          "grouped_false_warning_events": 16,
+          "false_warnings_per_hour": 39.59,
+          "window_support_nonfog": 1455,
+          "window_support_prefog": 120,
+          "window_support_fog": 440,
+          "window_prefog_precision": 0.0952,
+          "window_prefog_recall": 0.0167,
+          "window_prefog_f1": 0.0284,
+          "window_fog_precision": 0.5417,
+          "window_fog_recall": 0.325,
+          "window_fog_f1": 0.4062,
+          "window_macro_f1": 0.4285
+        },
+        {
+          "participant_id": "S06",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 10,
+          "eligible_prefog_episodes": 10,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 1,
+          "episodes_missed": 10,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1833.0,
+          "nonfog_walking_hours": 0.5092,
+          "raw_false_alarm_windows": 24,
+          "grouped_false_warning_events": 21,
+          "false_warnings_per_hour": 41.24,
+          "window_support_nonfog": 1833,
+          "window_support_prefog": 20,
+          "window_support_fog": 126,
+          "window_prefog_precision": 0.0294,
+          "window_prefog_recall": 0.05,
+          "window_prefog_f1": 0.037,
+          "window_fog_precision": 0.2567,
+          "window_fog_recall": 0.5317,
+          "window_fog_f1": 0.3463,
+          "window_macro_f1": 0.4358
+        },
+        {
+          "participant_id": "S07",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 24,
+          "eligible_prefog_episodes": 24,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 1,
+          "episodes_missed": 24,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 1468.0,
+          "nonfog_walking_hours": 0.4078,
+          "raw_false_alarm_windows": 8,
+          "grouped_false_warning_events": 8,
+          "false_warnings_per_hour": 19.62,
+          "window_support_nonfog": 1468,
+          "window_support_prefog": 48,
+          "window_support_fog": 71,
+          "window_prefog_precision": 0.0833,
+          "window_prefog_recall": 0.0208,
+          "window_prefog_f1": 0.0333,
+          "window_fog_precision": 0.0855,
+          "window_fog_recall": 0.6056,
+          "window_fog_f1": 0.1498,
+          "window_macro_f1": 0.3319
+        },
+        {
+          "participant_id": "S08",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 14,
+          "eligible_prefog_episodes": 14,
+          "episodes_warned": 0,
+          "episodes_onset_coincident": 0,
+          "episodes_missed": 14,
+          "episode_warning_sensitivity_pct": 0.0,
+          "lead_time_median_sec": null,
+          "lead_time_mean_sec": null,
+          "lead_times_sec": [],
+          "nonfog_walking_sec": 532.0,
+          "nonfog_walking_hours": 0.1478,
+          "raw_false_alarm_windows": 3,
+          "grouped_false_warning_events": 3,
+          "false_warnings_per_hour": 20.3,
+          "window_support_nonfog": 532,
+          "window_support_prefog": 28,
+          "window_support_fog": 196,
+          "window_prefog_precision": 0.0,
+          "window_prefog_recall": 0.0,
+          "window_prefog_f1": 0.0,
+          "window_fog_precision": 0.3689,
+          "window_fog_recall": 0.1939,
+          "window_fog_f1": 0.2542,
+          "window_macro_f1": 0.3509
+        },
+        {
+          "participant_id": "S09",
+          "horizon_sec": 2.0,
+          "total_fog_episodes": 27,
+          "eligible_prefog_episodes": 27,
+          "episodes_warned": 1,
+          "episodes_onset_coincident": 3,
+          "episodes_missed": 26,
+          "episode_warning_sensitivity_pct": 3.7,
+          "lead_time_median_sec": 1.0,
+          "lead_time_mean_sec": 1.0,
+          "lead_times_sec": [
+            1.0
+          ],
+          "nonfog_walking_sec": 1399.0,
+          "nonfog_walking_hours": 0.3886,
+          "raw_false_alarm_windows": 10,
+          "grouped_false_warning_events": 8,
+          "false_warnings_per_hour": 20.59,
+          "window_support_nonfog": 1399,
+          "window_support_prefog": 54,
+          "window_support_fog": 255,
+          "window_prefog_precision": 0.1333,
+          "window_prefog_recall": 0.0741,
+          "window_prefog_f1": 0.0952,
+          "window_fog_precision": 0.5085,
+          "window_fog_recall": 0.4706,
+          "window_fog_f1": 0.4888,
+          "window_macro_f1": 0.4997
+        }
+      ]
+    }
+  }
+}

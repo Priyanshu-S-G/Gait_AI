@@ -1,0 +1,7 @@
+target_fa_cap,budget,confirmation,test_suffix_episodes,warned_episodes,micro_sensitivity_pct,macro_sensitivity_pct,lead_time_median_sec,test_exposure_hours,grouped_fa_events,micro_fa_per_hour,macro_fa_per_hour
+50.0,B0_global,2-of-2,104,7,6.73,6.14,0.5,1.7796,74,41.58,45.17
+50.0,B1_first3,2-of-2,104,20,19.23,20.75,1.25,1.7796,130,73.05,87.41
+50.0,B3_first50pct,2-of-2,104,16,15.38,15.72,0.875,1.7796,67,37.65,39.95
+20.0,B0_global,2-of-2,104,1,0.96,0.66,0.25,1.7796,33,18.54,26.08
+20.0,B1_first3,2-of-2,104,14,13.46,13.93,1.125,1.7796,93,52.26,58.17
+20.0,B3_first50pct,2-of-2,104,8,7.69,7.26,0.5,1.7796,16,8.99,9.31

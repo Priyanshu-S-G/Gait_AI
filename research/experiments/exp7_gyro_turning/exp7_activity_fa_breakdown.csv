@@ -1,0 +1,13 @@
+feature_set,model,raw_fa_straight_walk,raw_fa_turning,turning_fa_share_pct
+A_Acc_63,RandomForest,65,55,45.83
+A_Acc_63,ExtraTrees,1,7,87.5
+A_Acc_63,LogisticRegression,1602,539,25.18
+B_Gyro_63,RandomForest,83,122,59.51
+B_Gyro_63,ExtraTrees,11,38,77.55
+B_Gyro_63,LogisticRegression,1502,685,31.32
+C_AccGyro_126,RandomForest,49,92,65.25
+C_AccGyro_126,ExtraTrees,1,9,90.0
+C_AccGyro_126,LogisticRegression,1532,625,28.98
+D_AccGyro_Turning_132,RandomForest,61,94,60.65
+D_AccGyro_Turning_132,ExtraTrees,2,10,83.33
+D_AccGyro_Turning_132,LogisticRegression,1246,515,29.24

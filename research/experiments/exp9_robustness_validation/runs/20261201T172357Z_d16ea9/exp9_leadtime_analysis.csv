@@ -1,0 +1,3 @@
+model,status,n_advance_warned,median_sec,q25_sec,q75_sec,iqr_sec,min_sec,max_sec
+Exp7_D,ok,25,2.5,2.25,2.5,0.25,0.25,2.5
+Exp8_C,ok,33,2.5,2.25,2.5,0.25,0.5,2.5

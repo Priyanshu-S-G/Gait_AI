@@ -1,0 +1,10 @@
+experiment,source_code_exists,config_exists,historical_outputs_exist,runs_found,latest_completed_run_id,manifest_hashes_valid,predictions_schema_valid,metrics_recomputed_from_predictions,recomputed_summary,independent_reproduction_claimed,evidence_classification
+Exp 1,True,N/A (inline config),True,1,20261201T160233Z_93248b,True,No predictions,No,,No,Executed run manifest & output hashes valid
+Exp 2,True,N/A (inline config),True,0,none,False,No predictions,No,,No,Historical files present (no fresh run executed)
+Exp 3,True,N/A (inline config),True,0,none,False,No predictions,No,,No,Historical files present (no fresh run executed)
+Exp 4,True,True,True,0,none,False,No predictions,No,,No,Historical files present (no fresh run executed)
+Exp 5,True,True,True,1,20261201T160616Z_b08c45,True,No predictions,No,,No,Executed run manifest & output hashes valid
+Exp 6,True,True,True,1,20261201T161013Z_0682ce,True,No predictions,No,,No,Executed run manifest & output hashes valid
+Exp 7,True,N/A (inline config),True,1,20261201T155943Z_68f4d2,True,Yes,Yes,"D_AccGyro_Turning_132_RandomForest.csv: sens=28.09%, FA/hr=240.21",No,Run manifest valid & metrics recomputed from saved predictions
+Exp 8,True,True,True,1,20261201T160324Z_990d7e,True,Yes,Yes,"D_TurningConditioned_Logic.csv: sens=44.94%, FA/hr=395.39",No,Run manifest valid & metrics recomputed from saved predictions
+Exp 9,True,True,True,1,20261201T160647Z_cf52fa,True,No predictions,No,,No,Executed run manifest & output hashes valid

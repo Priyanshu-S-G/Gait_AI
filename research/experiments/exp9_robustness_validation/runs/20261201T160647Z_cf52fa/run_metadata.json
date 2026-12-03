@@ -1,0 +1,17 @@
+{
+  "experiment_id": "Exp9_Robustness_Validation",
+  "run_id": "20261201T160647Z_cf52fa",
+  "status": "completed",
+  "updated_utc": "2026-12-01T16:06:53.011722+00:00",
+  "code_revision": "source-sha256:2cc91a768ec1100a",
+  "entrypoint": "research.experiments.exp9_robustness_validation.exp9_analysis",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp9_robustness_validation\\exp9_analysis.py --exp7-pred research/experiments/exp7_gyro_turning/runs/20261201T155943Z_68f4d2/predictions/D_AccGyro_Turning_132_RandomForest.csv --exp8-pred research/experiments/exp8_turning_aware/runs/20261201T160324Z_990d7e/predictions/C_TwoStage_Hierarchical.csv --sampling-rate-hz 60.0",
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "error": null
+}

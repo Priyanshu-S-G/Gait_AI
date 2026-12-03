@@ -1,0 +1,7 @@
+model,activity_code,activity_name,activity_exposure_hours,raw_fa_windows,grouped_fa_events,fa_per_activity_hour
+Exp7_D,1,Straight_Walk,0.3631,61,54,148.71
+Exp8_C,1,Straight_Walk,0.3631,83,73,201.03
+Exp7_D,6,Right_Turn,0.0508,30,23,453.08
+Exp8_C,6,Right_Turn,0.0508,33,25,492.48
+Exp7_D,7,Left_Turn,0.0655,64,36,549.73
+Exp8_C,7,Left_Turn,0.0655,54,38,580.28

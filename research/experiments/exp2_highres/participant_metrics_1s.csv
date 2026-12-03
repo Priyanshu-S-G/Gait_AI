@@ -1,0 +1,9 @@
+participant_id,horizon_sec,max_achievable_lead_time_sec,total_fog_episodes,eligible_prefog_episodes,episodes_warned,episodes_onset_coincident,episodes_missed,episode_warning_sensitivity_pct,lead_time_median_sec,lead_time_mean_sec,lead_times_sec,nonfog_walking_sec,nonfog_walking_hours,raw_false_alarm_windows,grouped_false_warning_events,false_warnings_per_hour,window_support_nonfog,window_support_prefog,window_support_fog,window_prefog_precision,window_prefog_recall,window_prefog_f1,window_fog_precision,window_fog_recall,window_fog_f1,window_macro_f1
+S01,1.0,0.5,23,23,0,0,23,0.0,,,[],1770.0,0.4917,9,9,18.31,7054,69,387,0.0,0.0,0.0,0.1057,0.7649,0.1858,0.3224
+S02,1.0,0.5,24,24,0,0,24,0.0,,,[],1206.25,0.3351,0,0,0.0,4801,72,690,0.0,0.0,0.0,0.5059,0.558,0.5307,0.4858
+S03,1.0,0.5,49,48,0,0,48,0.0,,,[],1668.5,0.4635,7,5,10.79,6624,144,1075,0.0,0.0,0.0,0.4173,0.5981,0.4916,0.4636
+S05,1.0,0.5,66,66,0,0,66,0.0,,,[],1541.75,0.4283,9,8,18.68,6097,198,1800,0.0,0.0,0.0,0.5194,0.26,0.3465,0.4019
+S06,1.0,0.5,10,10,0,0,10,0.0,,,[],1847.25,0.5131,4,4,7.8,7374,30,511,0.0,0.0,0.0,0.2238,0.3503,0.2731,0.4022
+S07,1.0,0.5,24,24,0,0,24,0.0,,,[],1501.25,0.417,1,1,2.4,5979,72,291,0.0,0.0,0.0,0.1017,0.5739,0.1728,0.341
+S08,1.0,0.5,14,14,0,0,14,0.0,,,[],553.0,0.1536,1,1,6.51,2194,42,784,0.0,0.0,0.0,0.2571,0.0804,0.1224,0.3116
+S09,1.0,0.5,27,27,0,0,27,0.0,,,[],1439.25,0.3998,0,0,0.0,5725,81,1041,0.0,0.0,0.0,0.5561,0.4524,0.4989,0.4728

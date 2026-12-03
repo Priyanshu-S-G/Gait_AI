@@ -1,0 +1,297 @@
+{
+  "experiment_id": "Exp5_False_Alarm_Suppression",
+  "run_id": "20261202T025644Z_ac7e07",
+  "created_utc": "2026-12-02T03:00:11.656650+00:00",
+  "code_revision": "source-sha256:9240219579f9ed58",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "9240219579f9ed5887d3525c9b529d0776807bdf79b4d5438f814673b5d386b1",
+    "short_id": "source-sha256:9240219579f9ed58",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp5_false_alarm_suppression.run_exp5_benchmark",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\run_exp5_benchmark.py",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "extract_data",
+    "threshold_sweep",
+    "confirmation_sweep",
+    "cooldown_sweep",
+    "nested_loso",
+    "personalization_thresholds",
+    "plots"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "experiment": "Experiment 5: False-Alarm Suppression and Practical Prediction Optimization",
+    "random_state": 42,
+    "baseline": {
+      "dataset": "DAPHNET",
+      "sensor_location": "left_shank",
+      "channels": [
+        1,
+        2,
+        3
+      ],
+      "sampling_rate_hz": 64,
+      "window_sec": 0.5,
+      "window_samples": 32,
+      "stride_sec": 0.25,
+      "stride_samples": 16,
+      "horizon_sec": 3.0,
+      "horizon_samples": 192,
+      "model": "RandomForestClassifier(n_estimators=100, class_weight='balanced', min_samples_leaf=2, random_state=42)",
+      "manifestors": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "expected_exp4_baseline": {
+        "eligible_episodes": 206,
+        "warned_episodes": 73,
+        "episode_sensitivity_pct": 35.44,
+        "lead_time_median_sec": 1.25,
+        "false_warnings_per_hour": 167.85
+      }
+    },
+    "thresholds": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "temporal_confirmations": [
+      {
+        "name": "1-of-1 (single)",
+        "k": 1,
+        "n": 1
+      },
+      {
+        "name": "2-of-2 (consecutive)",
+        "k": 2,
+        "n": 2
+      },
+      {
+        "name": "3-of-3 (consecutive)",
+        "k": 3,
+        "n": 3
+      },
+      {
+        "name": "2-of-3",
+        "k": 2,
+        "n": 3
+      },
+      {
+        "name": "2-of-4",
+        "k": 2,
+        "n": 4
+      },
+      {
+        "name": "3-of-4",
+        "k": 3,
+        "n": 4
+      },
+      {
+        "name": "3-of-5",
+        "k": 3,
+        "n": 5
+      }
+    ],
+    "cooldown_sec_list": [
+      0.0,
+      2.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "operating_point_fa_caps": [
+      100.0,
+      50.0,
+      20.0,
+      10.0,
+      5.0
+    ],
+    "personalization_threshold_analysis": {
+      "purge_sec": 5.0,
+      "purge_samples": 320,
+      "budgets": [
+        "B0_global",
+        "B1_first3",
+        "B3_first50pct"
+      ]
+    }
+  },
+  "inputs": {
+    "config": {
+      "kind": "file",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\experiment5_config.json",
+      "exists": true,
+      "size_bytes": 1524,
+      "sha256": "a0340f992c1de8ccc954d29c3731721a1c42f1f1f8e1b182b2ab67ab502498bc"
+    },
+    "daphnet_dataset": {
+      "kind": "directory",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\prototype\\data\\daphnet\\dataset_fog_release\\dataset",
+      "exists": true,
+      "file_count": 17,
+      "size_bytes": 89154885,
+      "sha256": "d04eb8322b40b63ae8061f136c184ed468c023a9954b214c0104104de0508494",
+      "files": {
+        "S01R01.txt": {
+          "size_bytes": 7082363,
+          "sha256": "05730742ca730272a6b646287b5ec4bb46cc92f83ac4dc65b2b2a701442f7ae3"
+        },
+        "S01R02.txt": {
+          "size_bytes": 2420400,
+          "sha256": "db380b744d14e3143ffa771edeb4083a6b9ce5cd526e7c0c9f9d3c437e2d5d8e"
+        },
+        "S02R01.txt": {
+          "size_bytes": 3305073,
+          "sha256": "ce31232163db05c9e98197c9e5764aed347d8638c8a5f12809387ac8df7d80d7"
+        },
+        "S02R02.txt": {
+          "size_bytes": 4176203,
+          "sha256": "5729938ebc77f99b913c486a13c12d14a6ebc0c230b91119e33cd23fa8aa3dcf"
+        },
+        "S03R01.txt": {
+          "size_bytes": 6729933,
+          "sha256": "9d31d02e8e056ae839c291476d0a10f1ff0c92f03c70ea67ca5054805756ec63"
+        },
+        "S03R02.txt": {
+          "size_bytes": 1788121,
+          "sha256": "08982a9238f2a6fdeed34bb1e1c4a18239bf6c29c21123c77511068a371fdaa5"
+        },
+        "S03R03.txt": {
+          "size_bytes": 3050194,
+          "sha256": "cdbab3338b7578979c1c0015a9a9b2518393b2b5506504990e61a121dd8667aa"
+        },
+        "S04R01.txt": {
+          "size_bytes": 9175016,
+          "sha256": "636d2dc154fccdbd838b498582e90fb324ba9dfec32da316cf757b2ebd367746"
+        },
+        "S05R01.txt": {
+          "size_bytes": 5087332,
+          "sha256": "26dd8bf809a60f81572c904d1d37faa79f8a0e7489df4623bce3c8b4a6cbfc52"
+        },
+        "S05R02.txt": {
+          "size_bytes": 4671577,
+          "sha256": "71b761adefae15c0bc7996fd1705bbced73f1409acabf6e03eb30c58425b204e"
+        },
+        "S06R01.txt": {
+          "size_bytes": 8386927,
+          "sha256": "4fc0c8a82e1a01820b87818fbf61ea40cc7f9ec08a214edfa778ba00a84fe753"
+        },
+        "S06R02.txt": {
+          "size_bytes": 2059530,
+          "sha256": "c7ff5acbbe1783e25be517de3c69f64b7052fe01c7d6e3b1b8d001d830608ff2"
+        },
+        "S07R01.txt": {
+          "size_bytes": 5560060,
+          "sha256": "0684b6ee03730301524f9196fe156c63653f39d9ac5f016e0ae82ba3fffbde43"
+        },
+        "S07R02.txt": {
+          "size_bytes": 2294382,
+          "sha256": "440573d7a95a973fcab2dc7ff4e3a14c61aa37d813183f3c538cafd44b7e0f0b"
+        },
+        "S08R01.txt": {
+          "size_bytes": 6502562,
+          "sha256": "9ebea5ebbb7922d5c7d6cd387d735bb055c8d0f747d1c2258880350ccf0b230c"
+        },
+        "S09R01.txt": {
+          "size_bytes": 8109308,
+          "sha256": "34f5a57902feec0bd2ae63425f32418571b855cbf180903c9bafd04e6942754d"
+        },
+        "S10R01.txt": {
+          "size_bytes": 8755904,
+          "sha256": "3683584039fac2072e5a47af7427b68ac63d45d5aa28156c55a24f42a3fc392b"
+        }
+      }
+    }
+  },
+  "outputs": {
+    "baseline_regression_check.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\baseline_regression_check.json",
+      "size_bytes": 387,
+      "sha256": "91b07a78676dbceab0821ec8cb06f4e2b9d6655c08c048a75e616d06c763780c"
+    },
+    "cooldown_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\cooldown_results.csv",
+      "size_bytes": 2267,
+      "sha256": "9c33595b6d47281791061727872088143aa6562fea32c0128f95268d38184e87"
+    },
+    "nested_loso_operating_points.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\nested_loso_operating_points.csv",
+      "size_bytes": 1830,
+      "sha256": "3216f78e6bd069eb48dd1adf1706782b9e6970c2a742ee13d5e16e6512c76320"
+    },
+    "participant_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\participant_breakdown.csv",
+      "size_bytes": 3856,
+      "sha256": "dd7c84ec90d3f1403433624cee16b5774f89ee079355dfd6af2b86024cc689b7"
+    },
+    "personalization_threshold_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\personalization_threshold_results.csv",
+      "size_bytes": 616,
+      "sha256": "f12931071dc7b81363f7f3e9a420e99635d3d9d6afd37c51d5ebda434e59ec70"
+    },
+    "plot_baseline_vs_postprocessing.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\plot_baseline_vs_postprocessing.png",
+      "size_bytes": 86345,
+      "sha256": "6b1c6c0993c80a2c975c8f00835a9abd86af1380e30637f68ce7465ce406b38d"
+    },
+    "plot_lead_time_distributions.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\plot_lead_time_distributions.png",
+      "size_bytes": 77547,
+      "sha256": "954a2981a5903c6bccb36469dd6814f29a191b2c33d5325334b6b6f4f3c2bedc"
+    },
+    "plot_participant_performance.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\plot_participant_performance.png",
+      "size_bytes": 90654,
+      "sha256": "2c8d8cbe233373eb3fa0cb54303ab5c79ec5c9b4ad735586966abcdee7c1cba0"
+    },
+    "plot_sensitivity_vs_fa.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\plot_sensitivity_vs_fa.png",
+      "size_bytes": 129071,
+      "sha256": "a0adf13610ba654f5d530ac9d676a27a2bfd1f407e0ce83f902ec4a77bf23e39"
+    },
+    "plot_sensitivity_vs_threshold.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\plot_sensitivity_vs_threshold.png",
+      "size_bytes": 113445,
+      "sha256": "45721217d412e228a9f5d0dc32fa66f27daee5f22604a94718e7762827d2ed9d"
+    },
+    "raw_fold_results.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\raw_fold_results.json",
+      "size_bytes": 26733,
+      "sha256": "4c19ace1e083bb0ff392903c95e88ba3430602aaa830e5438dc458d1fb8eeb54"
+    },
+    "temporal_confirmation_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\temporal_confirmation_results.csv",
+      "size_bytes": 4476,
+      "sha256": "34270d1a0af611e581ad6eba2f47ef226891ea1e4abb4a96e4f2fc41210ad030"
+    },
+    "threshold_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp5_false_alarm_suppression\\runs\\20261202T025644Z_ac7e07\\threshold_results.csv",
+      "size_bytes": 1239,
+      "sha256": "f0cd6afc40e15eeb2b1f3107b355b4be748c748088a5931571254289968fa490"
+    }
+  }
+}

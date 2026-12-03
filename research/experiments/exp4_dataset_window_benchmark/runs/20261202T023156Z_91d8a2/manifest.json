@@ -1,0 +1,293 @@
+{
+  "experiment_id": "Exp4_Dataset_Window_Benchmark",
+  "run_id": "20261202T023156Z_91d8a2",
+  "created_utc": "2026-12-02T02:56:16.707672+00:00",
+  "code_revision": "source-sha256:9240219579f9ed58",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "9240219579f9ed5887d3525c9b529d0776807bdf79b4d5438f814673b5d386b1",
+    "short_id": "source-sha256:9240219579f9ed58",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp4_dataset_window_benchmark.run_exp4_benchmark",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\run_exp4_benchmark.py",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "load_datasets",
+    "loso_benchmark",
+    "cross_dataset_harmonized"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "experiment": "Experiment 4: Cross-Dataset and Window-Size Model Benchmark",
+    "random_state": 42,
+    "datasets": {
+      "daphnet": {
+        "sampling_rate_hz": 64,
+        "sensor_location": "left_shank",
+        "channels": [
+          "ankle_fwd",
+          "ankle_vert",
+          "ankle_lat"
+        ],
+        "units": "milli-g",
+        "manifestors": [
+          "S01",
+          "S02",
+          "S03",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S09"
+        ],
+        "excluded_non_manifestors": [
+          "S04",
+          "S10"
+        ],
+        "evaluation": "8-fold LOSO"
+      },
+      "fogstar": {
+        "sampling_rate_hz": 60,
+        "sensor_location": "ankleL",
+        "channels": [
+          "ankleL_acc_x",
+          "ankleL_acc_y",
+          "ankleL_acc_z"
+        ],
+        "units": "g",
+        "manifestors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22
+        ],
+        "excluded_non_manifestors": [
+          6,
+          7,
+          8,
+          10,
+          14,
+          18
+        ],
+        "nonfog_valid_activities": [
+          1,
+          6,
+          7
+        ],
+        "evaluation": "16-fold LOSO"
+      }
+    },
+    "window_configs": [
+      {
+        "window_sec": 0.25,
+        "daphnet_window_samples": 16,
+        "daphnet_stride_samples": 8,
+        "fogstar_window_samples": 15,
+        "fogstar_stride_samples": 8
+      },
+      {
+        "window_sec": 0.5,
+        "daphnet_window_samples": 32,
+        "daphnet_stride_samples": 16,
+        "fogstar_window_samples": 30,
+        "fogstar_stride_samples": 15
+      },
+      {
+        "window_sec": 1.0,
+        "daphnet_window_samples": 64,
+        "daphnet_stride_samples": 32,
+        "fogstar_window_samples": 60,
+        "fogstar_stride_samples": 30
+      },
+      {
+        "window_sec": 2.0,
+        "daphnet_window_samples": 128,
+        "daphnet_stride_samples": 64,
+        "fogstar_window_samples": 120,
+        "fogstar_stride_samples": 60
+      }
+    ],
+    "horizons_sec": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "features_per_axis": [
+      "mean",
+      "std",
+      "min",
+      "max",
+      "rms",
+      "mean_abs_diff"
+    ],
+    "total_features": 18,
+    "models": {
+      "LogisticRegression": {
+        "type": "Pipeline(StandardScaler, LogisticRegression)",
+        "class_weight": "balanced",
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "RandomForest": {
+        "n_estimators": 100,
+        "class_weight": "balanced",
+        "min_samples_leaf": 2,
+        "random_state": 42
+      },
+      "ExtraTrees": {
+        "n_estimators": 100,
+        "class_weight": "balanced",
+        "min_samples_leaf": 2,
+        "random_state": 42
+      },
+      "HistGradientBoosting": {
+        "max_iter": 100,
+        "class_weight": "balanced",
+        "min_samples_leaf": 20,
+        "random_state": 42
+      }
+    },
+    "evaluation_rules": {
+      "causal_window_completion": true,
+      "advance_warning_condition": "lead_time_sec > 0.0",
+      "exposure_method": "per_recording_interval_union",
+      "false_warning_grouping_gap_sec": 0.0
+    }
+  },
+  "inputs": {
+    "config": {
+      "kind": "file",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\experiment4_config.json",
+      "exists": true,
+      "size_bytes": 2602,
+      "sha256": "9cf5dbd166488a87a40927b6d2c3b3526fc894d9b1b10dee99cc7dce18bbef79"
+    },
+    "daphnet_dataset": {
+      "kind": "directory",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\prototype\\data\\daphnet\\dataset_fog_release\\dataset",
+      "exists": true,
+      "file_count": 17,
+      "size_bytes": 89154885,
+      "sha256": "d04eb8322b40b63ae8061f136c184ed468c023a9954b214c0104104de0508494",
+      "files": {
+        "S01R01.txt": {
+          "size_bytes": 7082363,
+          "sha256": "05730742ca730272a6b646287b5ec4bb46cc92f83ac4dc65b2b2a701442f7ae3"
+        },
+        "S01R02.txt": {
+          "size_bytes": 2420400,
+          "sha256": "db380b744d14e3143ffa771edeb4083a6b9ce5cd526e7c0c9f9d3c437e2d5d8e"
+        },
+        "S02R01.txt": {
+          "size_bytes": 3305073,
+          "sha256": "ce31232163db05c9e98197c9e5764aed347d8638c8a5f12809387ac8df7d80d7"
+        },
+        "S02R02.txt": {
+          "size_bytes": 4176203,
+          "sha256": "5729938ebc77f99b913c486a13c12d14a6ebc0c230b91119e33cd23fa8aa3dcf"
+        },
+        "S03R01.txt": {
+          "size_bytes": 6729933,
+          "sha256": "9d31d02e8e056ae839c291476d0a10f1ff0c92f03c70ea67ca5054805756ec63"
+        },
+        "S03R02.txt": {
+          "size_bytes": 1788121,
+          "sha256": "08982a9238f2a6fdeed34bb1e1c4a18239bf6c29c21123c77511068a371fdaa5"
+        },
+        "S03R03.txt": {
+          "size_bytes": 3050194,
+          "sha256": "cdbab3338b7578979c1c0015a9a9b2518393b2b5506504990e61a121dd8667aa"
+        },
+        "S04R01.txt": {
+          "size_bytes": 9175016,
+          "sha256": "636d2dc154fccdbd838b498582e90fb324ba9dfec32da316cf757b2ebd367746"
+        },
+        "S05R01.txt": {
+          "size_bytes": 5087332,
+          "sha256": "26dd8bf809a60f81572c904d1d37faa79f8a0e7489df4623bce3c8b4a6cbfc52"
+        },
+        "S05R02.txt": {
+          "size_bytes": 4671577,
+          "sha256": "71b761adefae15c0bc7996fd1705bbced73f1409acabf6e03eb30c58425b204e"
+        },
+        "S06R01.txt": {
+          "size_bytes": 8386927,
+          "sha256": "4fc0c8a82e1a01820b87818fbf61ea40cc7f9ec08a214edfa778ba00a84fe753"
+        },
+        "S06R02.txt": {
+          "size_bytes": 2059530,
+          "sha256": "c7ff5acbbe1783e25be517de3c69f64b7052fe01c7d6e3b1b8d001d830608ff2"
+        },
+        "S07R01.txt": {
+          "size_bytes": 5560060,
+          "sha256": "0684b6ee03730301524f9196fe156c63653f39d9ac5f016e0ae82ba3fffbde43"
+        },
+        "S07R02.txt": {
+          "size_bytes": 2294382,
+          "sha256": "440573d7a95a973fcab2dc7ff4e3a14c61aa37d813183f3c538cafd44b7e0f0b"
+        },
+        "S08R01.txt": {
+          "size_bytes": 6502562,
+          "sha256": "9ebea5ebbb7922d5c7d6cd387d735bb055c8d0f747d1c2258880350ccf0b230c"
+        },
+        "S09R01.txt": {
+          "size_bytes": 8109308,
+          "sha256": "34f5a57902feec0bd2ae63425f32418571b855cbf180903c9bafd04e6942754d"
+        },
+        "S10R01.txt": {
+          "size_bytes": 8755904,
+          "sha256": "3683584039fac2072e5a47af7427b68ac63d45d5aa28156c55a24f42a3fc392b"
+        }
+      }
+    },
+    "fogstar_sensor": {
+      "kind": "file",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\prototype\\data\\FoG-star\\sensor_data.csv",
+      "exists": true,
+      "size_bytes": 119629580,
+      "sha256": "888875133fef386affddd0a5864f122d527d8d7bc588a69905cc0871bef53477"
+    }
+  },
+  "outputs": {
+    "benchmark_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\runs\\20261202T023156Z_91d8a2\\benchmark_results.csv",
+      "size_bytes": 13837,
+      "sha256": "9b35b8d2b07258abe2f1631fcb44f4d4b81f1febc8b4224b75e4db0484d7138b"
+    },
+    "participant_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\runs\\20261202T023156Z_91d8a2\\participant_breakdown.csv",
+      "size_bytes": 101435,
+      "sha256": "b10d847fd7e282e3bc2bf9144f8256c0e10d19d3e7962af86efca8047974dc0e"
+    },
+    "raw_fold_results.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\runs\\20261202T023156Z_91d8a2\\raw_fold_results.json",
+      "size_bytes": 621901,
+      "sha256": "7d4e7749f4f9a22a053b02c5a5ded04249eef75f0eaedeff52e765e9cfe6978b"
+    },
+    "cross_dataset_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp4_dataset_window_benchmark\\runs\\20261202T023156Z_91d8a2\\cross_dataset_results.csv",
+      "size_bytes": 2474,
+      "sha256": "a7222e19db2ad6dcfe67b119349b704f28212e8c6a20dfc6daa78736963e86ac"
+    }
+  }
+}

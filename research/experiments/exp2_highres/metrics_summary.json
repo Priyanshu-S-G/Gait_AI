@@ -1,0 +1,2565 @@
+{
+  "metadata": {
+    "dataset": "DAPHNET Freezing of Gait Benchmark",
+    "sampling_rate_hz": 64,
+    "channels": [
+      "ankle_forward",
+      "ankle_vertical",
+      "ankle_lateral"
+    ],
+    "window_length_sec": 0.5,
+    "window_stride_sec": 0.25,
+    "manifestors": [
+      "S01",
+      "S02",
+      "S03",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "excluded_non_manifestors": [
+      "S04",
+      "S10"
+    ]
+  },
+  "audit": {
+    "S01": {
+      "subject": "S01",
+      "total_samples": 204082,
+      "unannotated_samples": 82479,
+      "normal_samples": 114909,
+      "fog_samples": 6694,
+      "fog_episodes": 23,
+      "usable_1s_episodes": 23,
+      "usable_2s_episodes": 23,
+      "usable_3s_episodes": 22,
+      "files": [
+        "S01R01.txt",
+        "S01R02.txt"
+      ]
+    },
+    "S02": {
+      "subject": "S02",
+      "total_samples": 162206,
+      "unannotated_samples": 71644,
+      "normal_samples": 78953,
+      "fog_samples": 11609,
+      "fog_episodes": 24,
+      "usable_1s_episodes": 24,
+      "usable_2s_episodes": 22,
+      "usable_3s_episodes": 19,
+      "files": [
+        "S02R01.txt",
+        "S02R02.txt"
+      ]
+    },
+    "S03": {
+      "subject": "S03",
+      "total_samples": 253233,
+      "unannotated_samples": 124589,
+      "normal_samples": 110304,
+      "fog_samples": 18340,
+      "fog_episodes": 49,
+      "usable_1s_episodes": 48,
+      "usable_2s_episodes": 43,
+      "usable_3s_episodes": 38,
+      "files": [
+        "S03R01.txt",
+        "S03R02.txt",
+        "S03R03.txt"
+      ]
+    },
+    "S04": {
+      "subject": "S04",
+      "total_samples": 195737,
+      "unannotated_samples": 63255,
+      "normal_samples": 132482,
+      "fog_samples": 0,
+      "fog_episodes": 0,
+      "usable_1s_episodes": 0,
+      "usable_2s_episodes": 0,
+      "usable_3s_episodes": 0,
+      "files": [
+        "S04R01.txt"
+      ]
+    },
+    "S05": {
+      "subject": "S05",
+      "total_samples": 210632,
+      "unannotated_samples": 76866,
+      "normal_samples": 103396,
+      "fog_samples": 30370,
+      "fog_episodes": 66,
+      "usable_1s_episodes": 66,
+      "usable_2s_episodes": 60,
+      "usable_3s_episodes": 54,
+      "files": [
+        "S05R01.txt",
+        "S05R02.txt"
+      ]
+    },
+    "S06": {
+      "subject": "S06",
+      "total_samples": 219934,
+      "unannotated_samples": 92569,
+      "normal_samples": 118952,
+      "fog_samples": 8413,
+      "fog_episodes": 10,
+      "usable_1s_episodes": 10,
+      "usable_2s_episodes": 10,
+      "usable_3s_episodes": 10,
+      "files": [
+        "S06R01.txt",
+        "S06R02.txt"
+      ]
+    },
+    "S07": {
+      "subject": "S07",
+      "total_samples": 169860,
+      "unannotated_samples": 66818,
+      "normal_samples": 97829,
+      "fog_samples": 5213,
+      "fog_episodes": 24,
+      "usable_1s_episodes": 24,
+      "usable_2s_episodes": 24,
+      "usable_3s_episodes": 22,
+      "files": [
+        "S07R01.txt",
+        "S07R02.txt"
+      ]
+    },
+    "S08": {
+      "subject": "S08",
+      "total_samples": 136589,
+      "unannotated_samples": 87305,
+      "normal_samples": 36425,
+      "fog_samples": 12859,
+      "fog_episodes": 14,
+      "usable_1s_episodes": 14,
+      "usable_2s_episodes": 14,
+      "usable_3s_episodes": 14,
+      "files": [
+        "S08R01.txt"
+      ]
+    },
+    "S09": {
+      "subject": "S09",
+      "total_samples": 172311,
+      "unannotated_samples": 60946,
+      "normal_samples": 94078,
+      "fog_samples": 17287,
+      "fog_episodes": 27,
+      "usable_1s_episodes": 27,
+      "usable_2s_episodes": 27,
+      "usable_3s_episodes": 27,
+      "files": [
+        "S09R01.txt"
+      ]
+    },
+    "S10": {
+      "subject": "S10",
+      "total_samples": 193303,
+      "unannotated_samples": 50581,
+      "normal_samples": 142722,
+      "fog_samples": 0,
+      "fog_episodes": 0,
+      "usable_1s_episodes": 0,
+      "usable_2s_episodes": 0,
+      "usable_3s_episodes": 0,
+      "files": [
+        "S10R01.txt"
+      ]
+    }
+  },
+  "results_1s": {
+    "loso": {
+      "protocol": "Leave-One-Subject-Out (LOSO)",
+      "horizon": "1.0s Horizon",
+      "overall_confusion_matrix": [
+        [
+          39257,
+          31,
+          6560
+        ],
+        [
+          403,
+          0,
+          305
+        ],
+        [
+          3887,
+          20,
+          2672
+        ]
+      ],
+      "macro_f1": 0.4032925708695112,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.9014857510276253,
+          "recall": 0.8562423660792183,
+          "f1_score": 0.8782817830974887,
+          "support": 45848
+        },
+        "Pre-FoG": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 708
+        },
+        "FoG": {
+          "precision": 0.28017196183286147,
+          "recall": 0.406140750873993,
+          "f1_score": 0.33159592951104494,
+          "support": 6579
+        }
+      },
+      "fold_summaries": [
+        {
+          "subject": "S01",
+          "test_windows": 7510,
+          "support_nonfog": 7054,
+          "support_prefog": 69,
+          "support_fog": 387,
+          "macro_f1": 0.3223685525379188,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.7648578811369509,
+          "confusion_matrix": [
+            [
+              4592,
+              9,
+              2453
+            ],
+            [
+              18,
+              0,
+              51
+            ],
+            [
+              90,
+              1,
+              296
+            ]
+          ]
+        },
+        {
+          "subject": "S02",
+          "test_windows": 5563,
+          "support_nonfog": 4801,
+          "support_prefog": 72,
+          "support_fog": 690,
+          "macro_f1": 0.48578348191396875,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.5579710144927537,
+          "confusion_matrix": [
+            [
+              4449,
+              0,
+              352
+            ],
+            [
+              48,
+              0,
+              24
+            ],
+            [
+              304,
+              1,
+              385
+            ]
+          ]
+        },
+        {
+          "subject": "S03",
+          "test_windows": 7843,
+          "support_nonfog": 6624,
+          "support_prefog": 144,
+          "support_fog": 1075,
+          "macro_f1": 0.463571799311167,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.598139534883721,
+          "confusion_matrix": [
+            [
+              5807,
+              7,
+              810
+            ],
+            [
+              56,
+              0,
+              88
+            ],
+            [
+              430,
+              2,
+              643
+            ]
+          ]
+        },
+        {
+          "subject": "S05",
+          "test_windows": 8095,
+          "support_nonfog": 6097,
+          "support_prefog": 198,
+          "support_fog": 1800,
+          "macro_f1": 0.40192992293280416,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.26,
+          "confusion_matrix": [
+            [
+              5705,
+              9,
+              383
+            ],
+            [
+              148,
+              0,
+              50
+            ],
+            [
+              1329,
+              3,
+              468
+            ]
+          ]
+        },
+        {
+          "subject": "S06",
+          "test_windows": 7915,
+          "support_nonfog": 7374,
+          "support_prefog": 30,
+          "support_fog": 511,
+          "macro_f1": 0.4022370563579695,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.350293542074364,
+          "confusion_matrix": [
+            [
+              6760,
+              4,
+              610
+            ],
+            [
+              19,
+              0,
+              11
+            ],
+            [
+              328,
+              4,
+              179
+            ]
+          ]
+        },
+        {
+          "subject": "S07",
+          "test_windows": 6342,
+          "support_nonfog": 5979,
+          "support_prefog": 72,
+          "support_fog": 291,
+          "macro_f1": 0.34099972820962027,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.5738831615120275,
+          "confusion_matrix": [
+            [
+              4538,
+              1,
+              1440
+            ],
+            [
+              37,
+              0,
+              35
+            ],
+            [
+              121,
+              3,
+              167
+            ]
+          ]
+        },
+        {
+          "subject": "S08",
+          "test_windows": 3020,
+          "support_nonfog": 2194,
+          "support_prefog": 42,
+          "support_fog": 784,
+          "macro_f1": 0.3116161118231512,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.08035714285714286,
+          "confusion_matrix": [
+            [
+              2018,
+              1,
+              175
+            ],
+            [
+              35,
+              0,
+              7
+            ],
+            [
+              721,
+              0,
+              63
+            ]
+          ]
+        },
+        {
+          "subject": "S09",
+          "test_windows": 6847,
+          "support_nonfog": 5725,
+          "support_prefog": 81,
+          "support_fog": 1041,
+          "macro_f1": 0.4728243537584193,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.45244956772334294,
+          "confusion_matrix": [
+            [
+              5388,
+              0,
+              337
+            ],
+            [
+              42,
+              0,
+              39
+            ],
+            [
+              564,
+              6,
+              471
+            ]
+          ]
+        }
+      ],
+      "event_evaluation": {
+        "horizon_sec": 1.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 0.5,
+        "total_evaluated_episodes": 236,
+        "successfully_warned_episodes": 0,
+        "onset_coincident_only_episodes": 0,
+        "missed_episodes": 236,
+        "episode_warning_sensitivity_pct": 0.0,
+        "lead_times_sec": [],
+        "lead_time_mean_sec": null,
+        "lead_time_median_sec": null,
+        "lead_time_min_sec": null,
+        "lead_time_max_sec": null,
+        "raw_false_alarm_windows": 31,
+        "grouped_false_warning_events": 28,
+        "active_fog_predicted_as_prefog_windows": 20,
+        "total_nonfog_walking_sec": 11527.25,
+        "total_nonfog_walking_hours": 3.202,
+        "false_warnings_per_hour": 8.74,
+        "false_warnings_per_minute": 0.15,
+        "warned_episode_ids": [],
+        "onset_coincident_episode_ids": [],
+        "per_participant": [
+          {
+            "participant_id": "S01",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 23,
+            "eligible_prefog_episodes": 23,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 23,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1770.0,
+            "nonfog_walking_hours": 0.4917,
+            "raw_false_alarm_windows": 9,
+            "grouped_false_warning_events": 9,
+            "false_warnings_per_hour": 18.31,
+            "window_support_nonfog": 7054,
+            "window_support_prefog": 69,
+            "window_support_fog": 387,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.1057,
+            "window_fog_recall": 0.7649,
+            "window_fog_f1": 0.1858,
+            "window_macro_f1": 0.3224
+          },
+          {
+            "participant_id": "S02",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 24,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 24,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1206.25,
+            "nonfog_walking_hours": 0.3351,
+            "raw_false_alarm_windows": 0,
+            "grouped_false_warning_events": 0,
+            "false_warnings_per_hour": 0.0,
+            "window_support_nonfog": 4801,
+            "window_support_prefog": 72,
+            "window_support_fog": 690,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.5059,
+            "window_fog_recall": 0.558,
+            "window_fog_f1": 0.5307,
+            "window_macro_f1": 0.4858
+          },
+          {
+            "participant_id": "S03",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 49,
+            "eligible_prefog_episodes": 48,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 48,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1668.5,
+            "nonfog_walking_hours": 0.4635,
+            "raw_false_alarm_windows": 7,
+            "grouped_false_warning_events": 5,
+            "false_warnings_per_hour": 10.79,
+            "window_support_nonfog": 6624,
+            "window_support_prefog": 144,
+            "window_support_fog": 1075,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.4173,
+            "window_fog_recall": 0.5981,
+            "window_fog_f1": 0.4916,
+            "window_macro_f1": 0.4636
+          },
+          {
+            "participant_id": "S05",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 66,
+            "eligible_prefog_episodes": 66,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 66,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1541.75,
+            "nonfog_walking_hours": 0.4283,
+            "raw_false_alarm_windows": 9,
+            "grouped_false_warning_events": 8,
+            "false_warnings_per_hour": 18.68,
+            "window_support_nonfog": 6097,
+            "window_support_prefog": 198,
+            "window_support_fog": 1800,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.5194,
+            "window_fog_recall": 0.26,
+            "window_fog_f1": 0.3465,
+            "window_macro_f1": 0.4019
+          },
+          {
+            "participant_id": "S06",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 10,
+            "eligible_prefog_episodes": 10,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 10,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1847.25,
+            "nonfog_walking_hours": 0.5131,
+            "raw_false_alarm_windows": 4,
+            "grouped_false_warning_events": 4,
+            "false_warnings_per_hour": 7.8,
+            "window_support_nonfog": 7374,
+            "window_support_prefog": 30,
+            "window_support_fog": 511,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2238,
+            "window_fog_recall": 0.3503,
+            "window_fog_f1": 0.2731,
+            "window_macro_f1": 0.4022
+          },
+          {
+            "participant_id": "S07",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 24,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 24,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1501.25,
+            "nonfog_walking_hours": 0.417,
+            "raw_false_alarm_windows": 1,
+            "grouped_false_warning_events": 1,
+            "false_warnings_per_hour": 2.4,
+            "window_support_nonfog": 5979,
+            "window_support_prefog": 72,
+            "window_support_fog": 291,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.1017,
+            "window_fog_recall": 0.5739,
+            "window_fog_f1": 0.1728,
+            "window_macro_f1": 0.341
+          },
+          {
+            "participant_id": "S08",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 553.0,
+            "nonfog_walking_hours": 0.1536,
+            "raw_false_alarm_windows": 1,
+            "grouped_false_warning_events": 1,
+            "false_warnings_per_hour": 6.51,
+            "window_support_nonfog": 2194,
+            "window_support_prefog": 42,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2571,
+            "window_fog_recall": 0.0804,
+            "window_fog_f1": 0.1224,
+            "window_macro_f1": 0.3116
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 27,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1439.25,
+            "nonfog_walking_hours": 0.3998,
+            "raw_false_alarm_windows": 0,
+            "grouped_false_warning_events": 0,
+            "false_warnings_per_hour": 0.0,
+            "window_support_nonfog": 5725,
+            "window_support_prefog": 81,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.5561,
+            "window_fog_recall": 0.4524,
+            "window_fog_f1": 0.4989,
+            "window_macro_f1": 0.4728
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "protocol": "Fixed Participant Hold-out (Train: S01, S02, S03, S05, S06, S07 | Test: S08, S09)",
+      "horizon": "1.0s Horizon",
+      "train_windows": 43268,
+      "test_windows": 9867,
+      "confusion_matrix": [
+        [
+          7354,
+          1,
+          564
+        ],
+        [
+          77,
+          0,
+          46
+        ],
+        [
+          1300,
+          10,
+          515
+        ]
+      ],
+      "macro_f1": 0.4108386352454149,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.842286106975146,
+          "recall": 0.9286526076524814,
+          "f1_score": 0.8833633633633634,
+          "support": 7919
+        },
+        "Pre-FoG": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 123
+        },
+        "FoG": {
+          "precision": 0.4577777777777778,
+          "recall": 0.2821917808219178,
+          "f1_score": 0.34915254237288135,
+          "support": 1825
+        }
+      },
+      "event_evaluation": {
+        "horizon_sec": 1.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 0.5,
+        "total_evaluated_episodes": 41,
+        "successfully_warned_episodes": 0,
+        "onset_coincident_only_episodes": 0,
+        "missed_episodes": 41,
+        "episode_warning_sensitivity_pct": 0.0,
+        "lead_times_sec": [],
+        "lead_time_mean_sec": null,
+        "lead_time_median_sec": null,
+        "lead_time_min_sec": null,
+        "lead_time_max_sec": null,
+        "raw_false_alarm_windows": 1,
+        "grouped_false_warning_events": 1,
+        "active_fog_predicted_as_prefog_windows": 10,
+        "total_nonfog_walking_sec": 1992.25,
+        "total_nonfog_walking_hours": 0.5534,
+        "false_warnings_per_hour": 1.81,
+        "false_warnings_per_minute": 0.03,
+        "warned_episode_ids": [],
+        "onset_coincident_episode_ids": [],
+        "per_participant": [
+          {
+            "participant_id": "S08",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 553.0,
+            "nonfog_walking_hours": 0.1536,
+            "raw_false_alarm_windows": 0,
+            "grouped_false_warning_events": 0,
+            "false_warnings_per_hour": 0.0,
+            "window_support_nonfog": 2194,
+            "window_support_prefog": 42,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.25,
+            "window_fog_recall": 0.0982,
+            "window_fog_f1": 0.141,
+            "window_macro_f1": 0.3146
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 1.0,
+            "max_achievable_lead_time_sec": 0.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 27,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1439.25,
+            "nonfog_walking_hours": 0.3998,
+            "raw_false_alarm_windows": 1,
+            "grouped_false_warning_events": 1,
+            "false_warnings_per_hour": 2.5,
+            "window_support_nonfog": 5725,
+            "window_support_prefog": 81,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.5361,
+            "window_fog_recall": 0.4207,
+            "window_fog_f1": 0.4715,
+            "window_macro_f1": 0.4628
+          }
+        ]
+      }
+    }
+  },
+  "results_2s": {
+    "loso": {
+      "protocol": "Leave-One-Subject-Out (LOSO)",
+      "horizon": "2.0s Horizon",
+      "overall_confusion_matrix": [
+        [
+          37869,
+          206,
+          6878
+        ],
+        [
+          846,
+          35,
+          680
+        ],
+        [
+          3584,
+          118,
+          2877
+        ]
+      ],
+      "macro_f1": 0.41422927311030305,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.895269391711388,
+          "recall": 0.8424131871065335,
+          "f1_score": 0.8680374088846101,
+          "support": 44953
+        },
+        "Pre-FoG": {
+          "precision": 0.09749303621169916,
+          "recall": 0.02242152466367713,
+          "f1_score": 0.036458333333333336,
+          "support": 1561
+        },
+        "FoG": {
+          "precision": 0.2757067561092477,
+          "recall": 0.4373005015959872,
+          "f1_score": 0.3381920771129658,
+          "support": 6579
+        }
+      },
+      "fold_summaries": [
+        {
+          "subject": "S01",
+          "test_windows": 7510,
+          "support_nonfog": 6962,
+          "support_prefog": 161,
+          "support_fog": 387,
+          "macro_f1": 0.31125929952005477,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.7751937984496124,
+          "confusion_matrix": [
+            [
+              4322,
+              42,
+              2598
+            ],
+            [
+              42,
+              0,
+              119
+            ],
+            [
+              85,
+              2,
+              300
+            ]
+          ]
+        },
+        {
+          "subject": "S02",
+          "test_windows": 5558,
+          "support_nonfog": 4714,
+          "support_prefog": 154,
+          "support_fog": 690,
+          "macro_f1": 0.48798666881222036,
+          "prefog_precision": 0.041666666666666664,
+          "prefog_recall": 0.006493506493506494,
+          "prefog_f1": 0.011235955056179775,
+          "fog_recall": 0.6057971014492753,
+          "confusion_matrix": [
+            [
+              4299,
+              15,
+              400
+            ],
+            [
+              101,
+              1,
+              52
+            ],
+            [
+              264,
+              8,
+              418
+            ]
+          ]
+        },
+        {
+          "subject": "S03",
+          "test_windows": 7827,
+          "support_nonfog": 6451,
+          "support_prefog": 301,
+          "support_fog": 1075,
+          "macro_f1": 0.48181658683028533,
+          "prefog_precision": 0.19230769230769232,
+          "prefog_recall": 0.03322259136212625,
+          "prefog_f1": 0.056657223796033995,
+          "fog_recall": 0.6083720930232558,
+          "confusion_matrix": [
+            [
+              5667,
+              31,
+              753
+            ],
+            [
+              117,
+              10,
+              174
+            ],
+            [
+              410,
+              11,
+              654
+            ]
+          ]
+        },
+        {
+          "subject": "S05",
+          "test_windows": 8074,
+          "support_nonfog": 5854,
+          "support_prefog": 420,
+          "support_fog": 1800,
+          "macro_f1": 0.4137092071977167,
+          "prefog_precision": 0.1111111111111111,
+          "prefog_recall": 0.016666666666666666,
+          "prefog_f1": 0.028985507246376812,
+          "fog_recall": 0.2822222222222222,
+          "confusion_matrix": [
+            [
+              5453,
+              30,
+              371
+            ],
+            [
+              316,
+              7,
+              97
+            ],
+            [
+              1266,
+              26,
+              508
+            ]
+          ]
+        },
+        {
+          "subject": "S06",
+          "test_windows": 7915,
+          "support_nonfog": 7334,
+          "support_prefog": 70,
+          "support_fog": 511,
+          "macro_f1": 0.402189840766223,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.4070450097847358,
+          "confusion_matrix": [
+            [
+              6574,
+              44,
+              716
+            ],
+            [
+              34,
+              0,
+              36
+            ],
+            [
+              291,
+              12,
+              208
+            ]
+          ]
+        },
+        {
+          "subject": "S07",
+          "test_windows": 6342,
+          "support_nonfog": 5883,
+          "support_prefog": 168,
+          "support_fog": 291,
+          "macro_f1": 0.35654604557979225,
+          "prefog_precision": 0.13333333333333333,
+          "prefog_recall": 0.03571428571428571,
+          "prefog_f1": 0.056338028169014086,
+          "fog_recall": 0.584192439862543,
+          "confusion_matrix": [
+            [
+              4415,
+              25,
+              1443
+            ],
+            [
+              70,
+              6,
+              92
+            ],
+            [
+              107,
+              14,
+              170
+            ]
+          ]
+        },
+        {
+          "subject": "S08",
+          "test_windows": 3020,
+          "support_nonfog": 2138,
+          "support_prefog": 98,
+          "support_fog": 784,
+          "macro_f1": 0.32274089862816374,
+          "prefog_precision": 0.0,
+          "prefog_recall": 0.0,
+          "prefog_f1": 0.0,
+          "fog_recall": 0.1288265306122449,
+          "confusion_matrix": [
+            [
+              1896,
+              4,
+              238
+            ],
+            [
+              77,
+              0,
+              21
+            ],
+            [
+              679,
+              4,
+              101
+            ]
+          ]
+        },
+        {
+          "subject": "S09",
+          "test_windows": 6847,
+          "support_nonfog": 5617,
+          "support_prefog": 189,
+          "support_fog": 1041,
+          "macro_f1": 0.5064869635762991,
+          "prefog_precision": 0.16417910447761194,
+          "prefog_recall": 0.0582010582010582,
+          "prefog_f1": 0.0859375,
+          "fog_recall": 0.49759846301633043,
+          "confusion_matrix": [
+            [
+              5243,
+              15,
+              359
+            ],
+            [
+              89,
+              11,
+              89
+            ],
+            [
+              482,
+              41,
+              518
+            ]
+          ]
+        }
+      ],
+      "event_evaluation": {
+        "horizon_sec": 2.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 1.5,
+        "total_evaluated_episodes": 223,
+        "successfully_warned_episodes": 24,
+        "onset_coincident_only_episodes": 4,
+        "missed_episodes": 199,
+        "episode_warning_sensitivity_pct": 10.76,
+        "lead_times_sec": [
+          0.25,
+          0.5,
+          1.25,
+          0.75,
+          0.5,
+          0.75,
+          0.5,
+          1.0,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          1.5,
+          0.5,
+          0.75,
+          1.0,
+          1.5,
+          1.5,
+          0.25,
+          0.25,
+          1.0,
+          1.0,
+          1.25,
+          0.5
+        ],
+        "lead_time_mean_sec": 0.81,
+        "lead_time_median_sec": 0.75,
+        "lead_time_min_sec": 0.25,
+        "lead_time_max_sec": 1.5,
+        "raw_false_alarm_windows": 206,
+        "grouped_false_warning_events": 180,
+        "active_fog_predicted_as_prefog_windows": 118,
+        "total_nonfog_walking_sec": 11298.75,
+        "total_nonfog_walking_hours": 3.1385,
+        "false_warnings_per_hour": 57.35,
+        "false_warnings_per_minute": 0.96,
+        "warned_episode_ids": [
+          "S02R02_EP003",
+          "S03R01_EP012",
+          "S03R01_EP015",
+          "S03R01_EP024",
+          "S03R01_EP029",
+          "S03R01_EP031",
+          "S03R01_EP032",
+          "S03R01_EP035",
+          "S05R01_EP001",
+          "S05R01_EP005",
+          "S05R01_EP010",
+          "S05R02_EP006",
+          "S05R02_EP017",
+          "S07R01_EP002",
+          "S07R01_EP010",
+          "S07R02_EP002",
+          "S07R02_EP005",
+          "S09R01_EP010",
+          "S09R01_EP013",
+          "S09R01_EP014",
+          "S09R01_EP019",
+          "S09R01_EP021",
+          "S09R01_EP022",
+          "S09R01_EP026"
+        ],
+        "onset_coincident_episode_ids": [
+          "S03R01_EP025",
+          "S05R01_EP017",
+          "S07R01_EP006",
+          "S09R01_EP007"
+        ],
+        "per_participant": [
+          {
+            "participant_id": "S01",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 23,
+            "eligible_prefog_episodes": 23,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 23,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1746.75,
+            "nonfog_walking_hours": 0.4852,
+            "raw_false_alarm_windows": 42,
+            "grouped_false_warning_events": 37,
+            "false_warnings_per_hour": 76.26,
+            "window_support_nonfog": 6962,
+            "window_support_prefog": 161,
+            "window_support_fog": 387,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.0994,
+            "window_fog_recall": 0.7752,
+            "window_fog_f1": 0.1763,
+            "window_macro_f1": 0.3113
+          },
+          {
+            "participant_id": "S02",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 22,
+            "episodes_warned": 1,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 21,
+            "episode_warning_sensitivity_pct": 4.55,
+            "lead_time_median_sec": 0.25,
+            "lead_time_mean_sec": 0.25,
+            "lead_times_sec": [
+              0.25
+            ],
+            "nonfog_walking_sec": 1183.75,
+            "nonfog_walking_hours": 0.3288,
+            "raw_false_alarm_windows": 15,
+            "grouped_false_warning_events": 12,
+            "false_warnings_per_hour": 36.49,
+            "window_support_nonfog": 4714,
+            "window_support_prefog": 154,
+            "window_support_fog": 690,
+            "window_prefog_precision": 0.0417,
+            "window_prefog_recall": 0.0065,
+            "window_prefog_f1": 0.0112,
+            "window_fog_precision": 0.4805,
+            "window_fog_recall": 0.6058,
+            "window_fog_f1": 0.5359,
+            "window_macro_f1": 0.488
+          },
+          {
+            "participant_id": "S03",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 49,
+            "eligible_prefog_episodes": 43,
+            "episodes_warned": 7,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 36,
+            "episode_warning_sensitivity_pct": 16.28,
+            "lead_time_median_sec": 0.75,
+            "lead_time_mean_sec": 0.75,
+            "lead_times_sec": [
+              0.5,
+              1.25,
+              0.75,
+              0.5,
+              0.75,
+              0.5,
+              1.0
+            ],
+            "nonfog_walking_sec": 1623.5,
+            "nonfog_walking_hours": 0.451,
+            "raw_false_alarm_windows": 31,
+            "grouped_false_warning_events": 26,
+            "false_warnings_per_hour": 57.65,
+            "window_support_nonfog": 6451,
+            "window_support_prefog": 301,
+            "window_support_fog": 1075,
+            "window_prefog_precision": 0.1923,
+            "window_prefog_recall": 0.0332,
+            "window_prefog_f1": 0.0567,
+            "window_fog_precision": 0.4137,
+            "window_fog_recall": 0.6084,
+            "window_fog_f1": 0.4925,
+            "window_macro_f1": 0.4818
+          },
+          {
+            "participant_id": "S05",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 66,
+            "eligible_prefog_episodes": 60,
+            "episodes_warned": 5,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 55,
+            "episode_warning_sensitivity_pct": 8.33,
+            "lead_time_median_sec": 0.75,
+            "lead_time_mean_sec": 0.9,
+            "lead_times_sec": [
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              1.5
+            ],
+            "nonfog_walking_sec": 1479.0,
+            "nonfog_walking_hours": 0.4108,
+            "raw_false_alarm_windows": 30,
+            "grouped_false_warning_events": 26,
+            "false_warnings_per_hour": 63.29,
+            "window_support_nonfog": 5854,
+            "window_support_prefog": 420,
+            "window_support_fog": 1800,
+            "window_prefog_precision": 0.1111,
+            "window_prefog_recall": 0.0167,
+            "window_prefog_f1": 0.029,
+            "window_fog_precision": 0.5205,
+            "window_fog_recall": 0.2822,
+            "window_fog_f1": 0.366,
+            "window_macro_f1": 0.4137
+          },
+          {
+            "participant_id": "S06",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 10,
+            "eligible_prefog_episodes": 10,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 10,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 1837.25,
+            "nonfog_walking_hours": 0.5103,
+            "raw_false_alarm_windows": 44,
+            "grouped_false_warning_events": 39,
+            "false_warnings_per_hour": 76.42,
+            "window_support_nonfog": 7334,
+            "window_support_prefog": 70,
+            "window_support_fog": 511,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2167,
+            "window_fog_recall": 0.407,
+            "window_fog_f1": 0.2828,
+            "window_macro_f1": 0.4022
+          },
+          {
+            "participant_id": "S07",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 24,
+            "episodes_warned": 4,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 20,
+            "episode_warning_sensitivity_pct": 16.67,
+            "lead_time_median_sec": 0.88,
+            "lead_time_mean_sec": 0.94,
+            "lead_times_sec": [
+              0.5,
+              0.75,
+              1.0,
+              1.5
+            ],
+            "nonfog_walking_sec": 1477.25,
+            "nonfog_walking_hours": 0.4103,
+            "raw_false_alarm_windows": 25,
+            "grouped_false_warning_events": 22,
+            "false_warnings_per_hour": 53.61,
+            "window_support_nonfog": 5883,
+            "window_support_prefog": 168,
+            "window_support_fog": 291,
+            "window_prefog_precision": 0.1333,
+            "window_prefog_recall": 0.0357,
+            "window_prefog_f1": 0.0563,
+            "window_fog_precision": 0.0997,
+            "window_fog_recall": 0.5842,
+            "window_fog_f1": 0.1703,
+            "window_macro_f1": 0.3565
+          },
+          {
+            "participant_id": "S08",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 539.0,
+            "nonfog_walking_hours": 0.1497,
+            "raw_false_alarm_windows": 4,
+            "grouped_false_warning_events": 3,
+            "false_warnings_per_hour": 20.04,
+            "window_support_nonfog": 2138,
+            "window_support_prefog": 98,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2806,
+            "window_fog_recall": 0.1288,
+            "window_fog_f1": 0.1766,
+            "window_macro_f1": 0.3227
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 7,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 20,
+            "episode_warning_sensitivity_pct": 25.93,
+            "lead_time_median_sec": 1.0,
+            "lead_time_mean_sec": 0.82,
+            "lead_times_sec": [
+              1.5,
+              0.25,
+              0.25,
+              1.0,
+              1.0,
+              1.25,
+              0.5
+            ],
+            "nonfog_walking_sec": 1412.25,
+            "nonfog_walking_hours": 0.3923,
+            "raw_false_alarm_windows": 15,
+            "grouped_false_warning_events": 15,
+            "false_warnings_per_hour": 38.24,
+            "window_support_nonfog": 5617,
+            "window_support_prefog": 189,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.1642,
+            "window_prefog_recall": 0.0582,
+            "window_prefog_f1": 0.0859,
+            "window_fog_precision": 0.5362,
+            "window_fog_recall": 0.4976,
+            "window_fog_f1": 0.5162,
+            "window_macro_f1": 0.5065
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "protocol": "Fixed Participant Hold-out (Train: S01, S02, S03, S05, S06, S07 | Test: S08, S09)",
+      "horizon": "2.0s Horizon",
+      "train_windows": 43226,
+      "test_windows": 9867,
+      "confusion_matrix": [
+        [
+          7173,
+          24,
+          558
+        ],
+        [
+          168,
+          12,
+          107
+        ],
+        [
+          1220,
+          60,
+          545
+        ]
+      ],
+      "macro_f1": 0.43368871189230657,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.8378694077794651,
+          "recall": 0.9249516441005803,
+          "f1_score": 0.8792596224564845,
+          "support": 7755
+        },
+        "Pre-FoG": {
+          "precision": 0.125,
+          "recall": 0.041811846689895474,
+          "f1_score": 0.06266318537859007,
+          "support": 287
+        },
+        "FoG": {
+          "precision": 0.45041322314049587,
+          "recall": 0.29863013698630136,
+          "f1_score": 0.35914332784184516,
+          "support": 1825
+        }
+      },
+      "event_evaluation": {
+        "horizon_sec": 2.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 1.5,
+        "total_evaluated_episodes": 41,
+        "successfully_warned_episodes": 7,
+        "onset_coincident_only_episodes": 0,
+        "missed_episodes": 34,
+        "episode_warning_sensitivity_pct": 17.07,
+        "lead_times_sec": [
+          1.25,
+          0.75,
+          0.25,
+          0.5,
+          1.0,
+          0.5,
+          1.25
+        ],
+        "lead_time_mean_sec": 0.79,
+        "lead_time_median_sec": 0.75,
+        "lead_time_min_sec": 0.25,
+        "lead_time_max_sec": 1.25,
+        "raw_false_alarm_windows": 24,
+        "grouped_false_warning_events": 22,
+        "active_fog_predicted_as_prefog_windows": 60,
+        "total_nonfog_walking_sec": 1951.25,
+        "total_nonfog_walking_hours": 0.542,
+        "false_warnings_per_hour": 40.59,
+        "false_warnings_per_minute": 0.68,
+        "warned_episode_ids": [
+          "S09R01_EP007",
+          "S09R01_EP009",
+          "S09R01_EP013",
+          "S09R01_EP014",
+          "S09R01_EP019",
+          "S09R01_EP020",
+          "S09R01_EP022"
+        ],
+        "onset_coincident_episode_ids": [],
+        "per_participant": [
+          {
+            "participant_id": "S08",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 539.0,
+            "nonfog_walking_hours": 0.1497,
+            "raw_false_alarm_windows": 5,
+            "grouped_false_warning_events": 4,
+            "false_warnings_per_hour": 26.72,
+            "window_support_nonfog": 2138,
+            "window_support_prefog": 98,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2581,
+            "window_fog_recall": 0.102,
+            "window_fog_f1": 0.1463,
+            "window_macro_f1": 0.3141
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 2.0,
+            "max_achievable_lead_time_sec": 1.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 7,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 20,
+            "episode_warning_sensitivity_pct": 25.93,
+            "lead_time_median_sec": 0.75,
+            "lead_time_mean_sec": 0.79,
+            "lead_times_sec": [
+              1.25,
+              0.75,
+              0.25,
+              0.5,
+              1.0,
+              0.5,
+              1.25
+            ],
+            "nonfog_walking_sec": 1412.25,
+            "nonfog_walking_hours": 0.3923,
+            "raw_false_alarm_windows": 19,
+            "grouped_false_warning_events": 18,
+            "false_warnings_per_hour": 45.88,
+            "window_support_nonfog": 5617,
+            "window_support_prefog": 189,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.1395,
+            "window_prefog_recall": 0.0635,
+            "window_prefog_f1": 0.0873,
+            "window_fog_precision": 0.5167,
+            "window_fog_recall": 0.4467,
+            "window_fog_f1": 0.4791,
+            "window_macro_f1": 0.4936
+          }
+        ]
+      }
+    }
+  },
+  "results_3s": {
+    "loso": {
+      "protocol": "Leave-One-Subject-Out (LOSO)",
+      "horizon": "3.0s Horizon",
+      "overall_confusion_matrix": [
+        [
+          36864,
+          652,
+          6613
+        ],
+        [
+          1240,
+          136,
+          890
+        ],
+        [
+          3410,
+          286,
+          2883
+        ]
+      ],
+      "macro_f1": 0.42739643444279535,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.8879895938719468,
+          "recall": 0.8353690317025085,
+          "f1_score": 0.8608759618415983,
+          "support": 44129
+        },
+        "Pre-FoG": {
+          "precision": 0.1266294227188082,
+          "recall": 0.06001765225066196,
+          "f1_score": 0.081437125748503,
+          "support": 2266
+        },
+        "FoG": {
+          "precision": 0.27758521086077415,
+          "recall": 0.4382124943000456,
+          "f1_score": 0.3398762157382847,
+          "support": 6579
+        }
+      },
+      "fold_summaries": [
+        {
+          "subject": "S01",
+          "test_windows": 7504,
+          "support_nonfog": 6875,
+          "support_prefog": 242,
+          "support_fog": 387,
+          "macro_f1": 0.3280200612101794,
+          "prefog_precision": 0.07692307692307693,
+          "prefog_recall": 0.0371900826446281,
+          "prefog_f1": 0.05013927576601671,
+          "fog_recall": 0.7700258397932817,
+          "confusion_matrix": [
+            [
+              4272,
+              102,
+              2501
+            ],
+            [
+              81,
+              9,
+              152
+            ],
+            [
+              83,
+              6,
+              298
+            ]
+          ]
+        },
+        {
+          "subject": "S02",
+          "test_windows": 5538,
+          "support_nonfog": 4639,
+          "support_prefog": 209,
+          "support_fog": 690,
+          "macro_f1": 0.5254980975020883,
+          "prefog_precision": 0.1978021978021978,
+          "prefog_recall": 0.0861244019138756,
+          "prefog_f1": 0.12,
+          "fog_recall": 0.6202898550724638,
+          "confusion_matrix": [
+            [
+              4198,
+              40,
+              401
+            ],
+            [
+              137,
+              18,
+              54
+            ],
+            [
+              229,
+              33,
+              428
+            ]
+          ]
+        },
+        {
+          "subject": "S03",
+          "test_windows": 7794,
+          "support_nonfog": 6301,
+          "support_prefog": 418,
+          "support_fog": 1075,
+          "macro_f1": 0.5017860004998468,
+          "prefog_precision": 0.24,
+          "prefog_recall": 0.07177033492822966,
+          "prefog_f1": 0.11049723756906077,
+          "fog_recall": 0.6083720930232558,
+          "confusion_matrix": [
+            [
+              5567,
+              61,
+              673
+            ],
+            [
+              166,
+              30,
+              222
+            ],
+            [
+              387,
+              34,
+              654
+            ]
+          ]
+        },
+        {
+          "subject": "S05",
+          "test_windows": 8031,
+          "support_nonfog": 5637,
+          "support_prefog": 594,
+          "support_fog": 1800,
+          "macro_f1": 0.4228244525732563,
+          "prefog_precision": 0.125,
+          "prefog_recall": 0.021885521885521887,
+          "prefog_f1": 0.03724928366762178,
+          "fog_recall": 0.30833333333333335,
+          "confusion_matrix": [
+            [
+              5258,
+              54,
+              325
+            ],
+            [
+              431,
+              13,
+              150
+            ],
+            [
+              1208,
+              37,
+              555
+            ]
+          ]
+        },
+        {
+          "subject": "S06",
+          "test_windows": 7916,
+          "support_nonfog": 7295,
+          "support_prefog": 110,
+          "support_fog": 511,
+          "macro_f1": 0.40504321454261927,
+          "prefog_precision": 0.01607717041800643,
+          "prefog_recall": 0.045454545454545456,
+          "prefog_f1": 0.023752969121140142,
+          "fog_recall": 0.41487279843444225,
+          "confusion_matrix": [
+            [
+              6329,
+              237,
+              729
+            ],
+            [
+              47,
+              5,
+              58
+            ],
+            [
+              230,
+              69,
+              212
+            ]
+          ]
+        },
+        {
+          "subject": "S07",
+          "test_windows": 6324,
+          "support_nonfog": 5791,
+          "support_prefog": 242,
+          "support_fog": 291,
+          "macro_f1": 0.3589409012858306,
+          "prefog_precision": 0.13592233009708737,
+          "prefog_recall": 0.05785123966942149,
+          "prefog_f1": 0.08115942028985507,
+          "fog_recall": 0.5876288659793815,
+          "confusion_matrix": [
+            [
+              4249,
+              69,
+              1473
+            ],
+            [
+              97,
+              14,
+              131
+            ],
+            [
+              100,
+              20,
+              171
+            ]
+          ]
+        },
+        {
+          "subject": "S08",
+          "test_windows": 3020,
+          "support_nonfog": 2082,
+          "support_prefog": 154,
+          "support_fog": 784,
+          "macro_f1": 0.316096165125166,
+          "prefog_precision": 0.020833333333333332,
+          "prefog_recall": 0.006493506493506494,
+          "prefog_f1": 0.009900990099009901,
+          "fog_recall": 0.11224489795918367,
+          "confusion_matrix": [
+            [
+              1844,
+              40,
+              198
+            ],
+            [
+              123,
+              1,
+              30
+            ],
+            [
+              689,
+              7,
+              88
+            ]
+          ]
+        },
+        {
+          "subject": "S09",
+          "test_windows": 6847,
+          "support_nonfog": 5509,
+          "support_prefog": 297,
+          "support_fog": 1041,
+          "macro_f1": 0.5339639880626587,
+          "prefog_precision": 0.26285714285714284,
+          "prefog_recall": 0.15488215488215487,
+          "prefog_f1": 0.19491525423728814,
+          "fog_recall": 0.45821325648414984,
+          "confusion_matrix": [
+            [
+              5147,
+              49,
+              313
+            ],
+            [
+              158,
+              46,
+              93
+            ],
+            [
+              484,
+              80,
+              477
+            ]
+          ]
+        }
+      ],
+      "event_evaluation": {
+        "horizon_sec": 3.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 2.5,
+        "total_evaluated_episodes": 206,
+        "successfully_warned_episodes": 73,
+        "onset_coincident_only_episodes": 2,
+        "missed_episodes": 133,
+        "episode_warning_sensitivity_pct": 35.44,
+        "lead_times_sec": [
+          0.25,
+          1.5,
+          2.25,
+          2.25,
+          2.0,
+          1.25,
+          2.25,
+          0.5,
+          0.25,
+          0.5,
+          0.25,
+          2.25,
+          0.25,
+          0.5,
+          2.25,
+          1.5,
+          0.5,
+          2.0,
+          2.5,
+          0.75,
+          1.25,
+          2.0,
+          2.0,
+          2.25,
+          1.75,
+          0.5,
+          1.75,
+          2.5,
+          1.75,
+          1.75,
+          1.0,
+          1.5,
+          0.75,
+          0.75,
+          1.25,
+          0.75,
+          0.25,
+          2.25,
+          1.75,
+          2.5,
+          1.5,
+          1.75,
+          2.25,
+          2.5,
+          2.5,
+          1.75,
+          0.25,
+          0.75,
+          0.75,
+          1.75,
+          1.25,
+          0.75,
+          0.25,
+          1.0,
+          2.5,
+          0.5,
+          1.0,
+          1.25,
+          1.25,
+          2.25,
+          1.5,
+          1.0,
+          1.75,
+          2.5,
+          0.75,
+          0.75,
+          1.25,
+          0.5,
+          2.5,
+          1.25,
+          0.75,
+          1.75,
+          0.5
+        ],
+        "lead_time_mean_sec": 1.38,
+        "lead_time_median_sec": 1.25,
+        "lead_time_min_sec": 0.25,
+        "lead_time_max_sec": 2.5,
+        "raw_false_alarm_windows": 652,
+        "grouped_false_warning_events": 517,
+        "active_fog_predicted_as_prefog_windows": 286,
+        "total_nonfog_walking_sec": 11088.5,
+        "total_nonfog_walking_hours": 3.0801,
+        "false_warnings_per_hour": 167.85,
+        "false_warnings_per_minute": 2.8,
+        "warned_episode_ids": [
+          "S01R01_EP005",
+          "S01R01_EP006",
+          "S01R01_EP009",
+          "S01R01_EP010",
+          "S01R02_EP001",
+          "S01R02_EP002",
+          "S01R02_EP005",
+          "S02R01_EP005",
+          "S02R02_EP003",
+          "S02R02_EP004",
+          "S02R02_EP005",
+          "S02R02_EP006",
+          "S02R02_EP007",
+          "S02R02_EP011",
+          "S02R02_EP012",
+          "S02R02_EP013",
+          "S02R02_EP015",
+          "S03R01_EP002",
+          "S03R01_EP006",
+          "S03R01_EP012",
+          "S03R01_EP014",
+          "S03R01_EP017",
+          "S03R01_EP022",
+          "S03R01_EP024",
+          "S03R01_EP028",
+          "S03R01_EP029",
+          "S03R01_EP030",
+          "S03R01_EP031",
+          "S03R01_EP032",
+          "S03R01_EP033",
+          "S03R01_EP035",
+          "S03R01_EP037",
+          "S05R01_EP001",
+          "S05R01_EP005",
+          "S05R01_EP007",
+          "S05R01_EP010",
+          "S05R01_EP017",
+          "S05R01_EP030",
+          "S05R01_EP031",
+          "S05R01_EP033",
+          "S05R01_EP036",
+          "S05R02_EP020",
+          "S05R02_EP022",
+          "S05R02_EP025",
+          "S06R01_EP004",
+          "S06R01_EP006",
+          "S06R01_EP007",
+          "S06R01_EP009",
+          "S07R01_EP002",
+          "S07R01_EP006",
+          "S07R01_EP009",
+          "S07R01_EP010",
+          "S07R01_EP011",
+          "S07R02_EP002",
+          "S08R01_EP008",
+          "S09R01_EP001",
+          "S09R01_EP003",
+          "S09R01_EP004",
+          "S09R01_EP007",
+          "S09R01_EP008",
+          "S09R01_EP010",
+          "S09R01_EP011",
+          "S09R01_EP012",
+          "S09R01_EP013",
+          "S09R01_EP014",
+          "S09R01_EP016",
+          "S09R01_EP019",
+          "S09R01_EP020",
+          "S09R01_EP021",
+          "S09R01_EP022",
+          "S09R01_EP023",
+          "S09R01_EP024",
+          "S09R01_EP026"
+        ],
+        "onset_coincident_episode_ids": [
+          "S03R01_EP026",
+          "S07R02_EP007"
+        ],
+        "per_participant": [
+          {
+            "participant_id": "S01",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 23,
+            "eligible_prefog_episodes": 22,
+            "episodes_warned": 7,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 15,
+            "episode_warning_sensitivity_pct": 31.82,
+            "lead_time_median_sec": 2.0,
+            "lead_time_mean_sec": 1.68,
+            "lead_times_sec": [
+              0.25,
+              1.5,
+              2.25,
+              2.25,
+              2.0,
+              1.25,
+              2.25
+            ],
+            "nonfog_walking_sec": 1724.75,
+            "nonfog_walking_hours": 0.4791,
+            "raw_false_alarm_windows": 102,
+            "grouped_false_warning_events": 85,
+            "false_warnings_per_hour": 177.42,
+            "window_support_nonfog": 6875,
+            "window_support_prefog": 242,
+            "window_support_fog": 387,
+            "window_prefog_precision": 0.0769,
+            "window_prefog_recall": 0.0372,
+            "window_prefog_f1": 0.0501,
+            "window_fog_precision": 0.101,
+            "window_fog_recall": 0.77,
+            "window_fog_f1": 0.1786,
+            "window_macro_f1": 0.328
+          },
+          {
+            "participant_id": "S02",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 19,
+            "episodes_warned": 10,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 9,
+            "episode_warning_sensitivity_pct": 52.63,
+            "lead_time_median_sec": 0.5,
+            "lead_time_mean_sec": 0.88,
+            "lead_times_sec": [
+              0.5,
+              0.25,
+              0.5,
+              0.25,
+              2.25,
+              0.25,
+              0.5,
+              2.25,
+              1.5,
+              0.5
+            ],
+            "nonfog_walking_sec": 1164.75,
+            "nonfog_walking_hours": 0.3235,
+            "raw_false_alarm_windows": 40,
+            "grouped_false_warning_events": 38,
+            "false_warnings_per_hour": 117.45,
+            "window_support_nonfog": 4639,
+            "window_support_prefog": 209,
+            "window_support_fog": 690,
+            "window_prefog_precision": 0.1978,
+            "window_prefog_recall": 0.0861,
+            "window_prefog_f1": 0.12,
+            "window_fog_precision": 0.4847,
+            "window_fog_recall": 0.6203,
+            "window_fog_f1": 0.5442,
+            "window_macro_f1": 0.5255
+          },
+          {
+            "participant_id": "S03",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 49,
+            "eligible_prefog_episodes": 38,
+            "episodes_warned": 15,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 23,
+            "episode_warning_sensitivity_pct": 39.47,
+            "lead_time_median_sec": 1.75,
+            "lead_time_mean_sec": 1.68,
+            "lead_times_sec": [
+              2.0,
+              2.5,
+              0.75,
+              1.25,
+              2.0,
+              2.0,
+              2.25,
+              1.75,
+              0.5,
+              1.75,
+              2.5,
+              1.75,
+              1.75,
+              1.0,
+              1.5
+            ],
+            "nonfog_walking_sec": 1584.5,
+            "nonfog_walking_hours": 0.4401,
+            "raw_false_alarm_windows": 61,
+            "grouped_false_warning_events": 47,
+            "false_warnings_per_hour": 106.78,
+            "window_support_nonfog": 6301,
+            "window_support_prefog": 418,
+            "window_support_fog": 1075,
+            "window_prefog_precision": 0.24,
+            "window_prefog_recall": 0.0718,
+            "window_prefog_f1": 0.1105,
+            "window_fog_precision": 0.4222,
+            "window_fog_recall": 0.6084,
+            "window_fog_f1": 0.4985,
+            "window_macro_f1": 0.5018
+          },
+          {
+            "participant_id": "S05",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 66,
+            "eligible_prefog_episodes": 54,
+            "episodes_warned": 12,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 42,
+            "episode_warning_sensitivity_pct": 22.22,
+            "lead_time_median_sec": 1.62,
+            "lead_time_mean_sec": 1.52,
+            "lead_times_sec": [
+              0.75,
+              0.75,
+              1.25,
+              0.75,
+              0.25,
+              2.25,
+              1.75,
+              2.5,
+              1.5,
+              1.75,
+              2.25,
+              2.5
+            ],
+            "nonfog_walking_sec": 1423.25,
+            "nonfog_walking_hours": 0.3953,
+            "raw_false_alarm_windows": 54,
+            "grouped_false_warning_events": 43,
+            "false_warnings_per_hour": 108.77,
+            "window_support_nonfog": 5637,
+            "window_support_prefog": 594,
+            "window_support_fog": 1800,
+            "window_prefog_precision": 0.125,
+            "window_prefog_recall": 0.0219,
+            "window_prefog_f1": 0.0372,
+            "window_fog_precision": 0.5388,
+            "window_fog_recall": 0.3083,
+            "window_fog_f1": 0.3922,
+            "window_macro_f1": 0.4228
+          },
+          {
+            "participant_id": "S06",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 10,
+            "eligible_prefog_episodes": 10,
+            "episodes_warned": 4,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 6,
+            "episode_warning_sensitivity_pct": 40.0,
+            "lead_time_median_sec": 1.25,
+            "lead_time_mean_sec": 1.31,
+            "lead_times_sec": [
+              2.5,
+              1.75,
+              0.25,
+              0.75
+            ],
+            "nonfog_walking_sec": 1827.25,
+            "nonfog_walking_hours": 0.5076,
+            "raw_false_alarm_windows": 237,
+            "grouped_false_warning_events": 179,
+            "false_warnings_per_hour": 352.66,
+            "window_support_nonfog": 7295,
+            "window_support_prefog": 110,
+            "window_support_fog": 511,
+            "window_prefog_precision": 0.0161,
+            "window_prefog_recall": 0.0455,
+            "window_prefog_f1": 0.0238,
+            "window_fog_precision": 0.2122,
+            "window_fog_recall": 0.4149,
+            "window_fog_f1": 0.2808,
+            "window_macro_f1": 0.405
+          },
+          {
+            "participant_id": "S07",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 24,
+            "eligible_prefog_episodes": 22,
+            "episodes_warned": 6,
+            "episodes_onset_coincident": 1,
+            "episodes_missed": 16,
+            "episode_warning_sensitivity_pct": 27.27,
+            "lead_time_median_sec": 0.88,
+            "lead_time_mean_sec": 0.96,
+            "lead_times_sec": [
+              0.75,
+              1.75,
+              1.25,
+              0.75,
+              0.25,
+              1.0
+            ],
+            "nonfog_walking_sec": 1453.75,
+            "nonfog_walking_hours": 0.4038,
+            "raw_false_alarm_windows": 69,
+            "grouped_false_warning_events": 57,
+            "false_warnings_per_hour": 141.15,
+            "window_support_nonfog": 5791,
+            "window_support_prefog": 242,
+            "window_support_fog": 291,
+            "window_prefog_precision": 0.1359,
+            "window_prefog_recall": 0.0579,
+            "window_prefog_f1": 0.0812,
+            "window_fog_precision": 0.0963,
+            "window_fog_recall": 0.5876,
+            "window_fog_f1": 0.1655,
+            "window_macro_f1": 0.3589
+          },
+          {
+            "participant_id": "S08",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 1,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 13,
+            "episode_warning_sensitivity_pct": 7.14,
+            "lead_time_median_sec": 2.5,
+            "lead_time_mean_sec": 2.5,
+            "lead_times_sec": [
+              2.5
+            ],
+            "nonfog_walking_sec": 525.0,
+            "nonfog_walking_hours": 0.1458,
+            "raw_false_alarm_windows": 40,
+            "grouped_false_warning_events": 24,
+            "false_warnings_per_hour": 164.57,
+            "window_support_nonfog": 2082,
+            "window_support_prefog": 154,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0208,
+            "window_prefog_recall": 0.0065,
+            "window_prefog_f1": 0.0099,
+            "window_fog_precision": 0.2785,
+            "window_fog_recall": 0.1122,
+            "window_fog_f1": 0.16,
+            "window_macro_f1": 0.3161
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 18,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 9,
+            "episode_warning_sensitivity_pct": 66.67,
+            "lead_time_median_sec": 1.25,
+            "lead_time_mean_sec": 1.28,
+            "lead_times_sec": [
+              0.5,
+              1.0,
+              1.25,
+              1.25,
+              2.25,
+              1.5,
+              1.0,
+              1.75,
+              2.5,
+              0.75,
+              0.75,
+              1.25,
+              0.5,
+              2.5,
+              1.25,
+              0.75,
+              1.75,
+              0.5
+            ],
+            "nonfog_walking_sec": 1385.25,
+            "nonfog_walking_hours": 0.3848,
+            "raw_false_alarm_windows": 49,
+            "grouped_false_warning_events": 44,
+            "false_warnings_per_hour": 114.35,
+            "window_support_nonfog": 5509,
+            "window_support_prefog": 297,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.2629,
+            "window_prefog_recall": 0.1549,
+            "window_prefog_f1": 0.1949,
+            "window_fog_precision": 0.5402,
+            "window_fog_recall": 0.4582,
+            "window_fog_f1": 0.4958,
+            "window_macro_f1": 0.534
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "protocol": "Fixed Participant Hold-out (Train: S01, S02, S03, S05, S06, S07 | Test: S08, S09)",
+      "horizon": "3.0s Horizon",
+      "train_windows": 43107,
+      "test_windows": 9867,
+      "confusion_matrix": [
+        [
+          6993,
+          71,
+          527
+        ],
+        [
+          273,
+          39,
+          139
+        ],
+        [
+          1165,
+          133,
+          527
+        ]
+      ],
+      "macro_f1": 0.4448515217439984,
+      "per_class": {
+        "Non-FoG": {
+          "precision": 0.8294389752105326,
+          "recall": 0.9212225003293374,
+          "f1_score": 0.8729247284983148,
+          "support": 7591
+        },
+        "Pre-FoG": {
+          "precision": 0.16049382716049382,
+          "recall": 0.08647450110864745,
+          "f1_score": 0.11239193083573487,
+          "support": 451
+        },
+        "FoG": {
+          "precision": 0.44174350377200333,
+          "recall": 0.28876712328767123,
+          "f1_score": 0.3492379058979457,
+          "support": 1825
+        }
+      },
+      "event_evaluation": {
+        "horizon_sec": 3.0,
+        "grouping_gap_sec": 0.0,
+        "max_achievable_lead_time_sec": 2.5,
+        "total_evaluated_episodes": 41,
+        "successfully_warned_episodes": 18,
+        "onset_coincident_only_episodes": 0,
+        "missed_episodes": 23,
+        "episode_warning_sensitivity_pct": 43.9,
+        "lead_times_sec": [
+          1.0,
+          0.75,
+          1.25,
+          2.25,
+          0.75,
+          1.5,
+          1.0,
+          1.75,
+          0.25,
+          0.5,
+          1.75,
+          1.25,
+          0.5,
+          2.5,
+          1.25,
+          0.75,
+          2.5,
+          1.25
+        ],
+        "lead_time_mean_sec": 1.26,
+        "lead_time_median_sec": 1.25,
+        "lead_time_min_sec": 0.25,
+        "lead_time_max_sec": 2.5,
+        "raw_false_alarm_windows": 71,
+        "grouped_false_warning_events": 63,
+        "active_fog_predicted_as_prefog_windows": 133,
+        "total_nonfog_walking_sec": 1910.25,
+        "total_nonfog_walking_hours": 0.5306,
+        "false_warnings_per_hour": 118.73,
+        "false_warnings_per_minute": 1.98,
+        "warned_episode_ids": [
+          "S09R01_EP003",
+          "S09R01_EP004",
+          "S09R01_EP007",
+          "S09R01_EP008",
+          "S09R01_EP009",
+          "S09R01_EP010",
+          "S09R01_EP011",
+          "S09R01_EP012",
+          "S09R01_EP013",
+          "S09R01_EP014",
+          "S09R01_EP016",
+          "S09R01_EP019",
+          "S09R01_EP020",
+          "S09R01_EP021",
+          "S09R01_EP022",
+          "S09R01_EP023",
+          "S09R01_EP025",
+          "S09R01_EP026"
+        ],
+        "onset_coincident_episode_ids": [],
+        "per_participant": [
+          {
+            "participant_id": "S08",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 14,
+            "eligible_prefog_episodes": 14,
+            "episodes_warned": 0,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 14,
+            "episode_warning_sensitivity_pct": 0.0,
+            "lead_time_median_sec": null,
+            "lead_time_mean_sec": null,
+            "lead_times_sec": [],
+            "nonfog_walking_sec": 525.0,
+            "nonfog_walking_hours": 0.1458,
+            "raw_false_alarm_windows": 20,
+            "grouped_false_warning_events": 15,
+            "false_warnings_per_hour": 102.86,
+            "window_support_nonfog": 2082,
+            "window_support_prefog": 154,
+            "window_support_fog": 784,
+            "window_prefog_precision": 0.0,
+            "window_prefog_recall": 0.0,
+            "window_prefog_f1": 0.0,
+            "window_fog_precision": 0.2659,
+            "window_fog_recall": 0.1122,
+            "window_fog_f1": 0.1578,
+            "window_macro_f1": 0.3144
+          },
+          {
+            "participant_id": "S09",
+            "horizon_sec": 3.0,
+            "max_achievable_lead_time_sec": 2.5,
+            "total_fog_episodes": 27,
+            "eligible_prefog_episodes": 27,
+            "episodes_warned": 18,
+            "episodes_onset_coincident": 0,
+            "episodes_missed": 9,
+            "episode_warning_sensitivity_pct": 66.67,
+            "lead_time_median_sec": 1.25,
+            "lead_time_mean_sec": 1.26,
+            "lead_times_sec": [
+              1.0,
+              0.75,
+              1.25,
+              2.25,
+              0.75,
+              1.5,
+              1.0,
+              1.75,
+              0.25,
+              0.5,
+              1.75,
+              1.25,
+              0.5,
+              2.5,
+              1.25,
+              0.75,
+              2.5,
+              1.25
+            ],
+            "nonfog_walking_sec": 1385.25,
+            "nonfog_walking_hours": 0.3848,
+            "raw_false_alarm_windows": 51,
+            "grouped_false_warning_events": 48,
+            "false_warnings_per_hour": 124.74,
+            "window_support_nonfog": 5509,
+            "window_support_prefog": 297,
+            "window_support_fog": 1041,
+            "window_prefog_precision": 0.1848,
+            "window_prefog_recall": 0.1313,
+            "window_prefog_f1": 0.1535,
+            "window_fog_precision": 0.5093,
+            "window_fog_recall": 0.4217,
+            "window_fog_f1": 0.4614,
+            "window_macro_f1": 0.5082
+          }
+        ]
+      }
+    }
+  }
+}

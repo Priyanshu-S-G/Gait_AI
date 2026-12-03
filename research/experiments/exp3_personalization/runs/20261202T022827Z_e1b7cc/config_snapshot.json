@@ -1,0 +1,17 @@
+{
+  "purge_sec": 5.0,
+  "purge_samples": 320,
+  "budgets": [
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "horizons_sec": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "grouping_gap_sec": 0.0,
+  "random_state": 42
+}

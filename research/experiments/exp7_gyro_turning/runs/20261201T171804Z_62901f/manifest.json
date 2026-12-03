@@ -1,0 +1,160 @@
+{
+  "experiment_id": "Exp7_Gyro_Turning",
+  "run_id": "20261201T171804Z_62901f",
+  "created_utc": "2026-12-01T17:23:30.001406+00:00",
+  "code_revision": "source-sha256:9240219579f9ed58",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "9240219579f9ed5887d3525c9b529d0776807bdf79b4d5438f814673b5d386b1",
+    "short_id": "source-sha256:9240219579f9ed58",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp7_gyro_turning.exp7_evaluate",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\exp7_evaluate.py --cache-dir research/experiments/exp7_gyro_turning/runs/20261201T171720Z_b4c428",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "model_training",
+    "prediction_persistence",
+    "metric_calculation"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "dataset": "FoG-STAR",
+    "sampling_rate_hz": 60.0,
+    "horizon_sec": 3.0,
+    "stride_samples": 15,
+    "feature_sets": [
+      "A_Acc_63",
+      "B_Gyro_63",
+      "C_AccGyro_126",
+      "D_AccGyro_Turning_132"
+    ],
+    "models": [
+      "RandomForest",
+      "ExtraTrees",
+      "LogisticRegression"
+    ],
+    "random_state": 42,
+    "n_jobs": -1,
+    "cache_dir": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171720Z_b4c428"
+  },
+  "inputs": {
+    "features_exp7": {
+      "kind": "file",
+      "path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171720Z_b4c428\\features_exp7.npz",
+      "exists": true,
+      "size_bytes": 16285654,
+      "sha256": "a85b503cb7e3c0c2bc791fea691f8673508ff02aa8435e88007b80d2e665ca8a"
+    },
+    "meta_exp7": {
+      "kind": "file",
+      "path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171720Z_b4c428\\meta_exp7.csv",
+      "exists": true,
+      "size_bytes": 677127,
+      "sha256": "5b3b7d58804ed4116e4c37b6ab33e70f03c7472147aaae73765f3f76ee6d852f"
+    },
+    "extraction_provenance": {
+      "kind": "file",
+      "path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171720Z_b4c428\\extraction_provenance.json",
+      "exists": true,
+      "size_bytes": 946,
+      "sha256": "08d55e948875111d6dae524f697d9b8b1e7d3c676370d48188e15448fc570dfe"
+    },
+    "extraction_manifest": {
+      "kind": "file",
+      "path": "research\\experiments\\exp7_gyro_turning\\runs\\20261201T171720Z_b4c428\\manifest.json",
+      "exists": true,
+      "size_bytes": 2774,
+      "sha256": "2c3e836fb35a744e96c2dbbc285907b1938f9df4efabcc3a12592cf498cc0704"
+    }
+  },
+  "outputs": {
+    "A_Acc_63_RandomForest.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\A_Acc_63_RandomForest.csv",
+      "size_bytes": 1322582,
+      "sha256": "853e2dfe8fce3a2736f3c6d2c7efdc5564ee52a0dda7bb8fd2904b8d2291aa45"
+    },
+    "A_Acc_63_ExtraTrees.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\A_Acc_63_ExtraTrees.csv",
+      "size_bytes": 1301163,
+      "sha256": "acdc37ccefdc4bf680cac7be27b310c7886e98e3f248b989967865fc7d29783c"
+    },
+    "A_Acc_63_LogisticRegression.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\A_Acc_63_LogisticRegression.csv",
+      "size_bytes": 1394661,
+      "sha256": "b0653beb407e4de893046e77c6101af10a822766053589449f2364dbcde6b1d6"
+    },
+    "B_Gyro_63_RandomForest.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\B_Gyro_63_RandomForest.csv",
+      "size_bytes": 1333833,
+      "sha256": "0dd7cd1b2a0ec26f991686d497a5fc7d7a9eb1578ec37d4515189b2a672cdf9e"
+    },
+    "B_Gyro_63_ExtraTrees.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\B_Gyro_63_ExtraTrees.csv",
+      "size_bytes": 1312888,
+      "sha256": "5e284ac17f9a0fc41acf871fed8c133965de56ed974e50c91e92b39ba3909f45"
+    },
+    "B_Gyro_63_LogisticRegression.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\B_Gyro_63_LogisticRegression.csv",
+      "size_bytes": 1406459,
+      "sha256": "6f6002b83f0f2eef985cfb0926f6934ce49c81123eeaf3c48269a6ea3ff3d01b"
+    },
+    "C_AccGyro_126_RandomForest.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\C_AccGyro_126_RandomForest.csv",
+      "size_bytes": 1380265,
+      "sha256": "03824697f6bb1b48bebc7b83ee49c985d9303c12baa7d1d3554f48023bbd3604"
+    },
+    "C_AccGyro_126_ExtraTrees.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\C_AccGyro_126_ExtraTrees.csv",
+      "size_bytes": 1359601,
+      "sha256": "56be3dc06a45e958789de44ef8ebf5d41baa3cd21112f568db3dd398a3ebf0c9"
+    },
+    "C_AccGyro_126_LogisticRegression.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\C_AccGyro_126_LogisticRegression.csv",
+      "size_bytes": 1453122,
+      "sha256": "44aecd27c0f731fe9377b83930c105cad4ad86da7e0804a54f5b4dac8aa637dd"
+    },
+    "D_AccGyro_Turning_132_RandomForest.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\D_AccGyro_Turning_132_RandomForest.csv",
+      "size_bytes": 1473392,
+      "sha256": "c78c86df16c97c48930796c02d813c206c7467a5c0d0381bb21b23fcc40a74dc"
+    },
+    "D_AccGyro_Turning_132_ExtraTrees.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\D_AccGyro_Turning_132_ExtraTrees.csv",
+      "size_bytes": 1453069,
+      "sha256": "f27f0d9a5d70bc1dd9f00c6a7539cd66a80e67948f1dc39ef22e4f59d8891b50"
+    },
+    "D_AccGyro_Turning_132_LogisticRegression.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\predictions\\D_AccGyro_Turning_132_LogisticRegression.csv",
+      "size_bytes": 1546523,
+      "sha256": "45794a7f43f298fe6067dcfd5e5309f6b1d75dd85d6b0864b2e40d66d020a4f7"
+    },
+    "exp7_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\exp7_results.csv",
+      "size_bytes": 3706,
+      "sha256": "744b56740704c03a8f1568846cc903144bfb8406ccfc7697e66f469f8d0cb8d3"
+    },
+    "exp7_participant_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\exp7_participant_breakdown.csv",
+      "size_bytes": 7243,
+      "sha256": "8a11eafae36fbf7b4e6e90a179faa57300271468984d13796470298c2034fffd"
+    },
+    "exp7_activity_fa_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\exp7_activity_fa_breakdown.csv",
+      "size_bytes": 575,
+      "sha256": "9f2281aa40f3d95357ce9ab677fc9e1daff09ca495ca116d49fee4aac33837aa"
+    },
+    "raw_fold_results.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning\\runs\\20261201T171804Z_62901f\\raw_fold_results.json",
+      "size_bytes": 257947,
+      "sha256": "538e39f85bb3fe020405dd51a8656d1099cfd7d074d303f5c026d7572bb508ff"
+    }
+  }
+}

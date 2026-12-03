@@ -1,0 +1,2 @@
+participant_id,recording_file,start_sample,end_sample,start_time_sec,end_time_sec,window_count,max_prob_prefog
+S09,S09R01.txt,161460,161524,2522.8125,2523.8125,1,0.4346

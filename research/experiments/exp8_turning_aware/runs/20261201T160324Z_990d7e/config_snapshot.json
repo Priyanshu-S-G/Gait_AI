@@ -1,0 +1,35 @@
+{
+  "experiment": "Experiment 8: Turning-Aware False-Alarm Suppression",
+  "dataset": "FoG-STAR",
+  "sensor": "ankleL 6-axis IMU (60 Hz)",
+  "window_sec": 0.5,
+  "stride_sec": 0.25,
+  "horizon_sec": 3.0,
+  "evaluation": "16-fold LOSO",
+  "random_state": 42,
+  "n_bootstrap": 1000,
+  "baselines": {
+    "B_Gyro_63_1of1": {
+      "sens_pct": 31.46,
+      "fa_hr": 297.61,
+      "eligible": 89
+    },
+    "D_AccGyro_Turning_132_1of1": {
+      "sens_pct": 28.09,
+      "fa_hr": 240.21,
+      "eligible": 89
+    }
+  },
+  "configurations": [
+    "A_Baseline_B_Gyro_63",
+    "A_Baseline_D_AccGyro_Turning_132",
+    "B_TurningContext_Features",
+    "C_TwoStage_Hierarchical",
+    "D_TurningConditioned_Logic"
+  ],
+  "n_jobs": -1,
+  "turning_threshold": 0.5,
+  "config_d_turn_prob_threshold": 0.35,
+  "stride_samples": 15,
+  "cache_dir": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp7_gyro_turning"
+}

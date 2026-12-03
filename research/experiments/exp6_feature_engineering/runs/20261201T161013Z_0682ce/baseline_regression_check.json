@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "eligible_episodes": 206,
+    "warned_episodes": 73,
+    "episode_sensitivity_pct": 35.44,
+    "lead_time_median_sec": 1.25,
+    "false_warnings_per_hour": 167.85
+  },
+  "observed": {
+    "eligible_episodes": 206,
+    "warned_episodes": 73,
+    "episode_sensitivity_pct": 35.44,
+    "false_warnings_per_hour": 167.85
+  },
+  "matches_expected": true
+}

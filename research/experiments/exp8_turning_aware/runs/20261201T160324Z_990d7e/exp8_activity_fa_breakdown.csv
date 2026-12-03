@@ -1,0 +1,6 @@
+configuration,raw_fa_straight_1,raw_fa_right_turn_6,raw_fa_left_turn_7,turning_fa_share_pct
+A_Baseline_B_Gyro_63,83,34,88,59.51
+A_Baseline_D_AccGyro_Turning_132,61,30,64,60.65
+B_TurningContext_Features,57,32,57,60.96
+C_TwoStage_Hierarchical,83,33,54,51.18
+D_TurningConditioned_Logic,110,57,132,63.21

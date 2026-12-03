@@ -1,0 +1,25 @@
+Metric,DAPHNET (Bächlin et al. 2010),FoG-STAR (Borzì & Turetta et al. 2025/2026),WearGait-PD (FDA / JHU / VA 2026)
+Official DOI / Identifier,10.1109/TITB.2009.2036124 (PhysioNet / UCI),10.5281/zenodo.16989602 / 10.1038/s41597-026-06645-1,10.1038/s41597-026-06806-2 / Synapse syn52540892
+Access & License,Public Open Access (Free download),CC BY 4.0 (Direct Open Download on Zenodo),CC BY 4.0 (Gated on Synapse; Requires Account & Data Use Pledge)
+Access Difficulty,Very Low (Direct download),Very Low (Direct HTTP download from Zenodo),Moderate (Requires registration; signed terms; manual credentialing)
+Total Participants,10 (PD patients),22 (PD patients),185 (100 PD patients; 85 healthy controls)
+Freeze Manifestors,8 (80.0%),16 (72.7%: Subj 1-5; 9; 11-13; 15-17; 19-22),12 (12.0% of PD cohort)
+Non-Manifestors,2 (20.0%: S04; S10),6 (27.3%: Subj 6; 7; 8; 10; 14; 18),88 (88.0% of PD cohort + 85 controls)
+Total FoG Episodes,237 annotated episodes,101 unique episodes (0 cross-task/session spans),145 annotated episodes (across 12 manifestors)
+Total Sensor Duration,~8.3 hours total (~6.3 hours across 8 manifestors),1.52 hours (91.40 minutes / 329027 samples at 60 Hz),~100+ hours across cohort (unverified FoG trial subtotal)
+Mean Duration per Subject,~47.2 minutes (range 15-60 min across sessions),4.15 minutes (range 1.74 to 9.50 minutes),Task-dependent short trials (~2-5 min per trial)
+Sampling Frequency & Timestamps,64 Hz (continuous session files),60.0 Hz exact; synthetic concatenated timestamp (idx/60.0 s; NOT recording-local clock),100 Hz (documentation-level)
+Sensor Hardware,Custom 3-axis Accelerometers (MMA7260Q),4 Wearable IMUs,13 APDM Opal IMUs + 2 Smart Pressure Insoles
+Available IMU Channels,Accelerometer ONLY (3-axis),Accelerometer (3-axis g) + Gyroscope (3-axis deg/s),Accelerometer (3-axis) + Gyroscope (3-axis) + Magnetometer (3-axis) + Quaternions
+Sensor Placements,Ankle (shank); Upper Thigh; Lower Back (trunk),Left Ankle (ankleL); Right Ankle (ankleR); Lower Back (back); Wrist (wrist),Shanks; Ankles; Thighs; Lumbar; Sternum; Wrists; Insoles
+Sensor Missingness (Any of 6 Channels NaN),<0.1% unannotated,ankleL 3.11% (Subj 17 87.81%); ankleR 3.58% (0 NaN in FoG/pre-FoG); back 8.62%; wrist 4.90%,Reported negligible (unverified at file level)
+Compatibility with MPU6050,Partial (Accel only; no Gyro channels),Complete (3-axis Accel + 3-axis Gyro on bilateral ankles),Complete (3-axis Accel + 3-axis Gyro on shanks & ankles)
+Single-Sensor Isolation Feasibility,High (Ankle accelerometer isolated cleanly),Qualified (ankleR has 0 NaNs in FoG/pre-FoG; 32-40% missing in Subj 16/17 non-FoG tasks),High in principle (Shank or Ankle IMU isolated cleanly; unverified at file level)
+Annotation Quality & Temporal Resolution,Clinical video binary FoG labels (64 Hz),Video annotations (60 Hz): binary FoG + 3 severity levels + 7 activity codes (38/101 episodes have >1 activity),Frame-by-frame video annotations + synchronized walkway/insole pressure
+Pre-FoG Annotation Status,Derived retrospectively from FoG onset (NOT clinically annotated pre-FoG),Derived retrospectively from FoG onset (NOT clinically annotated pre-FoG),Derived retrospectively from FoG onset (NOT clinically annotated pre-FoG)
+Usable Pre-FoG Episodes (1.0s / 2.0s / 3.0s),236 / 223 / 208 (out of 237),100 / 97 / 93 (out of 101; 14% / 58.76% / 70.97% contain activity transitions),Unverified at file level (subject to discrete trial start boundaries)
+FoG & Pre-FoG Activity Context,Predominantly hallway walking and corridor gait,FoG turning: 91.06% samples / 92.08% ep majority / 86.14% onset; Pre-FoG turning: 76.00% (1s) / 64.95% (2s) / 45.16% (3s),Mixed structured motor tasks (TUG; 360 turns; 10m walk)
+Valid Non-FoG Gait Exposure,Long (~5.6 hours across 8 manifestors),73.53 min all fog==0; Valid Walk+Turn gait: 48.80 min all 22 (46.55 min valid ankleR) / 34.58 min 16 manifestors (33.20 min valid ankleR),Unverified at file level (moderate in non-freezers; short within 12 manifestors)
+Personalization / Calibration Feasibility,High (Multiple long 15-30 min sessions per subject),Infeasible (Brief 1.7-9.5 min recordings; ~2.08 min valid ankleR gait per manifestor),Moderate in principle (Multiple trials; only 12 manifestors)
+Clinical Metadata Included,Minimal (Subject ID; gender; trial notes),Rich (H&Y; MDS-UPDRS III; FoG-Q; MoCA; FES-I; PDQ-8),Very Rich (MDS-UPDRS; medication ON/OFF; DBS status; demographics)
+Final Experimental Role,Primary early-prediction and personalization benchmark,Secondary 6-axis IMU and turning-context benchmark,Deferred (retained as a future external validation reference only)

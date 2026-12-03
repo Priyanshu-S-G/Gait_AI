@@ -1,0 +1,136 @@
+{
+  "experiment_id": "Exp6_Feature_Engineering",
+  "run_id": "20261201T161013Z_0682ce",
+  "created_utc": "2026-12-01T16:15:52.630470+00:00",
+  "code_revision": "source-sha256:06489e227192eed1",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "06489e227192eed149348245b8bae7ce0bc97ae6231930dc8e9caba67f21a809",
+    "short_id": "source-sha256:06489e227192eed1",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp6_feature_engineering.run_exp6_benchmark",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\run_exp6_benchmark.py",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "extract_features",
+    "loso_comparison",
+    "feature_importances",
+    "nested_operating_points",
+    "plots"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "experiment": "Experiment 6: Predictive Feature Engineering for Early FoG Prediction",
+    "random_state": 42,
+    "baseline": {
+      "dataset": "DAPHNET",
+      "sensor_location": "left_shank",
+      "channels": [
+        1,
+        2,
+        3
+      ],
+      "sampling_rate_hz": 64,
+      "window_sec": 0.5,
+      "window_samples": 32,
+      "stride_sec": 0.25,
+      "stride_samples": 16,
+      "horizon_sec": 3.0,
+      "horizon_samples": 192,
+      "expected_exp4_baseline": {
+        "eligible_episodes": 206,
+        "warned_episodes": 73,
+        "episode_sensitivity_pct": 35.44,
+        "lead_time_median_sec": 1.25,
+        "false_warnings_per_hour": 167.85
+      }
+    },
+    "feature_sets": [
+      "Baseline_18",
+      "Baseline_Plus_Frequency_42",
+      "Baseline_Plus_Temporal_27",
+      "Baseline_Plus_CrossAxis_30",
+      "Combined_All_63"
+    ],
+    "models": [
+      "RandomForest",
+      "ExtraTrees",
+      "LogisticRegression"
+    ],
+    "post_processing_modes": [
+      "single_window_1of1",
+      "causal_2of3"
+    ],
+    "operating_point_fa_caps": [
+      50.0,
+      20.0,
+      10.0
+    ],
+    "thresholds": [
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ]
+  },
+  "inputs": {
+    "config": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\experiment6_config.json",
+      "exists": true,
+      "size_bytes": 1022,
+      "sha256": "ecba464c6f5da559e04ad0fbee7f3b1806e7e75fed6727bb74606b490b9b180e"
+    }
+  },
+  "outputs": {
+    "baseline_regression_check.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\baseline_regression_check.json",
+      "size_bytes": 387,
+      "sha256": "91b07a78676dbceab0821ec8cb06f4e2b9d6655c08c048a75e616d06c763780c"
+    },
+    "feature_comparison.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\feature_comparison.csv",
+      "size_bytes": 4920,
+      "sha256": "38e4cd6ce8a8d54b2227d182f54880eb2470bbe5b46330073ae55312c7a73ddf"
+    },
+    "feature_importances.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\feature_importances.csv",
+      "size_bytes": 2583,
+      "sha256": "ae1135a3ddc6455cf99fe8006c58cf8aee9d99726a5941b137938d3c899107ec"
+    },
+    "operating_point_results.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\operating_point_results.csv",
+      "size_bytes": 2299,
+      "sha256": "b97a48d6f5f7f2509a1287e54ab64dc2e4251c535b460f54272d2ba9c0df78c2"
+    },
+    "participant_breakdown.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\participant_breakdown.csv",
+      "size_bytes": 5255,
+      "sha256": "0550f339a42c5f24c35e29efefdff96956b777f28220de6637f188e36604c283"
+    },
+    "plot_feature_importance.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\plot_feature_importance.png",
+      "size_bytes": 126862,
+      "sha256": "a6fca57b6baa46db65693d2db7d21d63d38dc5ca128291dc30f6d0ce49a50e37"
+    },
+    "plot_sensitivity_vs_fa.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\plot_sensitivity_vs_fa.png",
+      "size_bytes": 105211,
+      "sha256": "0230f5b478396a6e7ffe643b8d603ae4a3f26a21b21ad23e880503305da125ca"
+    },
+    "raw_fold_results.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp6_feature_engineering\\runs\\20261201T161013Z_0682ce\\raw_fold_results.json",
+      "size_bytes": 185355,
+      "sha256": "ddb1938996f7e1e33b456974ec6271e480b9ce07a4fe3752f5dac56f7b7447aa"
+    }
+  }
+}

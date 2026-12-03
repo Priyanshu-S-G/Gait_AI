@@ -1,0 +1,279 @@
+{
+  "experiment_id": "Exp2_HighRes_Temporal",
+  "run_id": "20261202T022625Z_3fd369",
+  "created_utc": "2026-12-02T02:27:56.437010+00:00",
+  "code_revision": "source-sha256:9240219579f9ed58",
+  "source_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "9240219579f9ed5887d3525c9b529d0776807bdf79b4d5438f814673b5d386b1",
+    "short_id": "source-sha256:9240219579f9ed58",
+    "file_count": 45
+  },
+  "entrypoint": "research.experiments.exp2_highres.prefog_exp2_highres",
+  "command": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\prefog_exp2_highres.py",
+  "status": "completed",
+  "error": null,
+  "stages_executed": [
+    "audit_recordings",
+    "extract_windows",
+    "loso_evaluation",
+    "holdout_evaluation",
+    "report_generation"
+  ],
+  "environment": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "effective_config": {
+    "sampling_rate_hz": 64,
+    "window_len_sec": 0.5,
+    "window_stride_sec": 0.25,
+    "horizons_sec": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "grouping_gap_sec": 0.0,
+    "random_state": 42
+  },
+  "inputs": {
+    "daphnet_dataset": {
+      "kind": "directory",
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\prototype\\data\\daphnet\\dataset_fog_release\\dataset",
+      "exists": true,
+      "file_count": 17,
+      "size_bytes": 89154885,
+      "sha256": "d04eb8322b40b63ae8061f136c184ed468c023a9954b214c0104104de0508494",
+      "files": {
+        "S01R01.txt": {
+          "size_bytes": 7082363,
+          "sha256": "05730742ca730272a6b646287b5ec4bb46cc92f83ac4dc65b2b2a701442f7ae3"
+        },
+        "S01R02.txt": {
+          "size_bytes": 2420400,
+          "sha256": "db380b744d14e3143ffa771edeb4083a6b9ce5cd526e7c0c9f9d3c437e2d5d8e"
+        },
+        "S02R01.txt": {
+          "size_bytes": 3305073,
+          "sha256": "ce31232163db05c9e98197c9e5764aed347d8638c8a5f12809387ac8df7d80d7"
+        },
+        "S02R02.txt": {
+          "size_bytes": 4176203,
+          "sha256": "5729938ebc77f99b913c486a13c12d14a6ebc0c230b91119e33cd23fa8aa3dcf"
+        },
+        "S03R01.txt": {
+          "size_bytes": 6729933,
+          "sha256": "9d31d02e8e056ae839c291476d0a10f1ff0c92f03c70ea67ca5054805756ec63"
+        },
+        "S03R02.txt": {
+          "size_bytes": 1788121,
+          "sha256": "08982a9238f2a6fdeed34bb1e1c4a18239bf6c29c21123c77511068a371fdaa5"
+        },
+        "S03R03.txt": {
+          "size_bytes": 3050194,
+          "sha256": "cdbab3338b7578979c1c0015a9a9b2518393b2b5506504990e61a121dd8667aa"
+        },
+        "S04R01.txt": {
+          "size_bytes": 9175016,
+          "sha256": "636d2dc154fccdbd838b498582e90fb324ba9dfec32da316cf757b2ebd367746"
+        },
+        "S05R01.txt": {
+          "size_bytes": 5087332,
+          "sha256": "26dd8bf809a60f81572c904d1d37faa79f8a0e7489df4623bce3c8b4a6cbfc52"
+        },
+        "S05R02.txt": {
+          "size_bytes": 4671577,
+          "sha256": "71b761adefae15c0bc7996fd1705bbced73f1409acabf6e03eb30c58425b204e"
+        },
+        "S06R01.txt": {
+          "size_bytes": 8386927,
+          "sha256": "4fc0c8a82e1a01820b87818fbf61ea40cc7f9ec08a214edfa778ba00a84fe753"
+        },
+        "S06R02.txt": {
+          "size_bytes": 2059530,
+          "sha256": "c7ff5acbbe1783e25be517de3c69f64b7052fe01c7d6e3b1b8d001d830608ff2"
+        },
+        "S07R01.txt": {
+          "size_bytes": 5560060,
+          "sha256": "0684b6ee03730301524f9196fe156c63653f39d9ac5f016e0ae82ba3fffbde43"
+        },
+        "S07R02.txt": {
+          "size_bytes": 2294382,
+          "sha256": "440573d7a95a973fcab2dc7ff4e3a14c61aa37d813183f3c538cafd44b7e0f0b"
+        },
+        "S08R01.txt": {
+          "size_bytes": 6502562,
+          "sha256": "9ebea5ebbb7922d5c7d6cd387d735bb055c8d0f747d1c2258880350ccf0b230c"
+        },
+        "S09R01.txt": {
+          "size_bytes": 8109308,
+          "sha256": "34f5a57902feec0bd2ae63425f32418571b855cbf180903c9bafd04e6942754d"
+        },
+        "S10R01.txt": {
+          "size_bytes": 8755904,
+          "sha256": "3683584039fac2072e5a47af7427b68ac63d45d5aa28156c55a24f42a3fc392b"
+        }
+      }
+    }
+  },
+  "outputs": {
+    "confusion_matrix_1s_holdout.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_1s_holdout.csv",
+      "size_bytes": 76,
+      "sha256": "c15b6fa4de3d3b0bf7550d9c887af615c743d45365862953bce77a3454582e6c"
+    },
+    "confusion_matrix_1s_holdout.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_1s_holdout.png",
+      "size_bytes": 84492,
+      "sha256": "06498b414f6768834fbddba7ce405b0bf8714f84c7952facb3fad21bbe610ce9"
+    },
+    "confusion_matrix_1s_loso.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_1s_loso.csv",
+      "size_bytes": 82,
+      "sha256": "170f7a2ac53eb0d4fde3b105d8846a0c40cbec0519ba1be3a2275949ca24efe6"
+    },
+    "confusion_matrix_1s_loso.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_1s_loso.png",
+      "size_bytes": 91631,
+      "sha256": "c2ad5ab2c73c71e8de337554b77b8aab4b22dc18180afae4a7375d308b678193"
+    },
+    "confusion_matrix_2s_holdout.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_2s_holdout.csv",
+      "size_bytes": 80,
+      "sha256": "4bd00fe7dc8ed406e18b474107ebee12db9dfbb6e79fb7fd0881b212f68d04db"
+    },
+    "confusion_matrix_2s_holdout.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_2s_holdout.png",
+      "size_bytes": 86471,
+      "sha256": "f4a1a49405f8aa2c16af9d06c3e7c120ab5b2603101a8b6eeca790e41bf73ad7"
+    },
+    "confusion_matrix_2s_loso.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_2s_loso.csv",
+      "size_bytes": 85,
+      "sha256": "95796146cc67c74325aa5f803cd6e5d3bbdf5d6a04cd33fd67b9b57828fb4469"
+    },
+    "confusion_matrix_2s_loso.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_2s_loso.png",
+      "size_bytes": 95328,
+      "sha256": "7b39ee899cd70658d4941586e23578075430d0f94a0804ef17aa522dfa67116e"
+    },
+    "confusion_matrix_3s_holdout.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_3s_holdout.csv",
+      "size_bytes": 81,
+      "sha256": "4e1ff362cbbdcaabcd92b83ac83600ff6e624f82f9f16c7b51b620896a3158b0"
+    },
+    "confusion_matrix_3s_holdout.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_3s_holdout.png",
+      "size_bytes": 86922,
+      "sha256": "5e376aebb92330abcd0a2f60833465434983bd5c476230cfb63c58167ce3a0e8"
+    },
+    "confusion_matrix_3s_loso.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_3s_loso.csv",
+      "size_bytes": 87,
+      "sha256": "157f34650fea66889bd50000b7507c8d1da5d79b517567d00535addb659e7a2b"
+    },
+    "confusion_matrix_3s_loso.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\confusion_matrix_3s_loso.png",
+      "size_bytes": 95164,
+      "sha256": "d8ba535965082b637a44d6b420d735981947c5f100d83360b0c3bd1958d3b17c"
+    },
+    "event_warnings_1s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\event_warnings_1s.csv",
+      "size_bytes": 15261,
+      "sha256": "8b9af4ccecdae148a42b2a91f5f96cd9d5ba12c2402e9a22adc662eaab9c7823"
+    },
+    "event_warnings_2s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\event_warnings_2s.csv",
+      "size_bytes": 15229,
+      "sha256": "e669d2ea600f488863c03e75aa3800d17a0b675f7064affcfa027dff196a55cc"
+    },
+    "event_warnings_3s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\event_warnings_3s.csv",
+      "size_bytes": 15590,
+      "sha256": "95ceac15c1b2701f11af5279f93ed150efb9bf5ef9aead41edd42b0da78036bc"
+    },
+    "exp2_comparison_summary.png": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\exp2_comparison_summary.png",
+      "size_bytes": 240540,
+      "sha256": "df46783b1d664be83c076c66fd24799b1acb3b5d9e0648f728b01469a3a6c10a"
+    },
+    "exp2_highres_experiment_report.md": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\exp2_highres_experiment_report.md",
+      "size_bytes": 7579,
+      "sha256": "fb07bfcd96e8f81f0867bba318c908c749e4b930629948d77168f9a694090955"
+    },
+    "false_warnings_1s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\false_warnings_1s.csv",
+      "size_bytes": 1670,
+      "sha256": "e1ad527c9a5b5e55d8c9f2375875962232c4be76883190b1bbc86cac58010fa0"
+    },
+    "false_warnings_2s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\false_warnings_2s.csv",
+      "size_bytes": 10264,
+      "sha256": "9679b0535139d1858bb9e1da22845a9078a0934877c702bc307eb3dce0af9333"
+    },
+    "false_warnings_3s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\false_warnings_3s.csv",
+      "size_bytes": 29420,
+      "sha256": "8ccd3c1a7dcb605a6b1015e58236ea5e0bef1fefe78f8d1e0606f99796e85a87"
+    },
+    "holdout_predictions_1s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\holdout_predictions_1s.csv",
+      "size_bytes": 906184,
+      "sha256": "41bec5a4c7602e3d598f6cf0b016dee3be6ac3d20aaa67057845c573d58374d4"
+    },
+    "holdout_predictions_2s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\holdout_predictions_2s.csv",
+      "size_bytes": 914187,
+      "sha256": "a6c94586a60d666ce9f59521ec00640e44eab598b5a9f0e7ea57111a6fbeb03e"
+    },
+    "holdout_predictions_3s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\holdout_predictions_3s.csv",
+      "size_bytes": 916512,
+      "sha256": "9104b58972b4be6301ba522978bac1907cb9025e531f46f8c2b3bb30e3116f70"
+    },
+    "loso_predictions_1s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\loso_predictions_1s.csv",
+      "size_bytes": 4762078,
+      "sha256": "d1b734df63ab963b162bf35036f5d92d0989b14976dbcc4690931ed9631dc020"
+    },
+    "loso_predictions_2s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\loso_predictions_2s.csv",
+      "size_bytes": 4797649,
+      "sha256": "1c1c0fcec7e2438eecd8cd93a0147d8f4032388919d8280c36fcc225a3674451"
+    },
+    "loso_predictions_3s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\loso_predictions_3s.csv",
+      "size_bytes": 4815332,
+      "sha256": "9986d7ca81bc1cfa925c17e3f067181b74f248df738452da6c01e3a584b2a88c"
+    },
+    "metrics_summary.json": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\metrics_summary.json",
+      "size_bytes": 76698,
+      "sha256": "84e59964b2fe0bdcc1e888c46fa7296cfee844127310c677eba01f540894269e"
+    },
+    "participant_metrics.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\participant_metrics.csv",
+      "size_bytes": 4043,
+      "sha256": "f45d38b345b7cac39203e9364bd0143751abf60e21c4aa6fe972ea77b3684807"
+    },
+    "participant_metrics_1s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\participant_metrics_1s.csv",
+      "size_bytes": 1440,
+      "sha256": "a6584537aec6bb28e2b7e5ffccf764d8eaef895db1a490aa9b54577668740d42"
+    },
+    "participant_metrics_2s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\participant_metrics_2s.csv",
+      "size_bytes": 1688,
+      "sha256": "ba5d582780dc13fcf6ad40bb0d7ef445ed6195d907a84cced77290e590dc989f"
+    },
+    "participant_metrics_3s.csv": {
+      "path": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\research\\experiments\\exp2_highres\\runs\\20261202T022625Z_3fd369\\participant_metrics_3s.csv",
+      "size_bytes": 2029,
+      "sha256": "03859aa3372573b0998143122410a59048d82985e09a4413652f1b94f2a2ebd6"
+    }
+  }
+}

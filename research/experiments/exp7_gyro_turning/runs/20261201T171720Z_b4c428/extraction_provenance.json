@@ -1,0 +1,24 @@
+{
+  "feature_version": "exp7_v1.1",
+  "created_utc": "2026-12-01T17:17:42.025572+00:00",
+  "dataset": "FoG-STAR",
+  "dataset_source": "C:\\Users\\Priyanshu\\ML projects\\gait-ai\\prototype\\data\\FoG-star\\sensor_data.csv",
+  "dataset_sha256": "888875133fef386affddd0a5864f122d527d8d7bc588a69905cc0871bef53477",
+  "code_fingerprint": {
+    "scheme": "source-sha256",
+    "digest": "f813208369e2a79848d8f28f984c2a0b482c771c9e4fc647d4b56b218e6cfe3d",
+    "short_id": "source-sha256:f813208369e2a798",
+    "file_count": 5
+  },
+  "sampling_rate_hz": 60.0,
+  "sensor": "ankleL_6axis",
+  "window_samples": 30,
+  "stride_samples": 15,
+  "horizon_samples": 180,
+  "n_windows": 11687,
+  "n_participants": 16,
+  "n_recordings": 65,
+  "n_prefog_episodes": 89,
+  "features_sha256": "a85b503cb7e3c0c2bc791fea691f8673508ff02aa8435e88007b80d2e665ca8a",
+  "meta_sha256": "5b3b7d58804ed4116e4c37b6ab33e70f03c7472147aaae73765f3f76ee6d852f"
+}

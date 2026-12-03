@@ -1,0 +1,10 @@
+experiment,evidence_level,expected_files,present_files,missing_files,internal_consistency,metrics_recomputed_from_predictions,reproduced_by_retraining,leakage_status,timestamp_status,checks_executed
+Exp 1,Files present,1,1,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 2,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 3,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 4,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 5,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 6,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 7,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 8,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
+Exp 9,Files present,2,2,,Not checked,No,No,Not inferred from file presence,Not checked,Expected artifact existence only
