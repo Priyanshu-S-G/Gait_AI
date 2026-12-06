@@ -86,40 +86,39 @@ The [`prototype/`](prototype/README.md) workspace provides two isolated Streamli
 - **`prototype/app.py` (3-Page Lab Demo):** Concurrent window-level FoG detection (synthetic `50 Hz` waveform, real `64 Hz` DAPHNET, or CSV upload with leakage-free chronological/cross-recording splits), `64 Hz` DAPHNET replay with simulated Wokwi MQTT (`test.mosquitto.org`, `QoS 0`), and a passive OpenSim `Gait2392` normal-gait 3D GLB reference viewer.
 - **`prototype/physical_monitor_app.py` (`--server.port 8502`):** Standalone ESP32 + MPU6050 `$GG` UART monitor (`115200` baud, `64 Hz`), static resting calibration, and raw+calibrated CSV logging with live ML inference explicitly disabled (`UNKNOWN — LIVE FoG INFERENCE NOT INTEGRATED`).
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="assets/screenshots/fog_detection.png" alt="FoG Detection Dashboard" width="100%">
-<br><sub><b>FoG Detection Dashboard:</b> Synthetic <code>50 Hz</code> waveform demo with leakage-free chronological train/test splitting and window-overlap purge.</sub>
-</td>
-<td width="50%" align="center">
-<img src="assets/screenshots/replay_actuator.png" alt="DAPHNET Replay and Actuator" width="100%">
-<br><sub><b>DAPHNET Replay &amp; Actuator:</b> Continuous <code>64 Hz</code> playback of <code>S01R02.txt</code> (trained on <code>S01R01.txt</code>) with live ankle accelerometer stream and MQTT status cards.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<img src="assets/demos/wokwi_mqtt_replay.gif" alt="Wokwi and MQTT Replay Demonstration" width="100%">
-<br><sub><b>Live Replay → MQTT → Wokwi Demo:</b> Real-time state transitions from DAPHNET replay published via <code>test.mosquitto.org</code> (<code>QoS 0</code>) to the simulated ESP32 circuit.</sub>
-</td>
-<td width="50%" align="center">
-<img src="assets/screenshots/wokwi_fog_detected.png" alt="Wokwi ESP32 FoG Alert Active" width="100%">
-<br><sub><b>Wokwi Actuator Triggered:</b> Virtual ESP32 receiving a <code>FOG</code> command on <code>gaitguard/demo/ankle-fog-7f3a9c</code>, activating the GPIO 25 LED and GPIO 18 buzzer.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<img src="assets/demos/biomechanics.gif" alt="OpenSim Gait2392 3D Viewer Normal Gait" width="100%">
-<br><sub><b>OpenSim Biomechanics Viewer (Normal):</b> Interactive 3D <code>Gait2392</code> normal-gait reference animation synced via <code>replay_state.json</code> while classifier status is <code>NORMAL</code>.</sub>
-</td>
-<td width="50%" align="center">
-<img src="assets/screenshots/biomechanics_fog_detected.png" alt="OpenSim Gait2392 Paused on FoG Alert" width="100%">
-<br><sub><b>Biomechanics Viewer (FoG Alert Cue):</b> Passive viewport pausing normal-gait playback at <code>t = 0.55 s</code> when replay reports <code>FOG ALERT ACTIVE</code> (not Parkinsonian kinematics).</sub>
-</td>
-</tr>
-</table>
-</div>
+### Interface Preview
+
+<p align="center">
+  <img src="assets/screenshots/fog_detection.png" alt="FoG Detection Dashboard" width="100%">
+  <br>
+  <sub><b>FoG Detection Dashboard:</b> Synthetic <code>50 Hz</code> waveform demo with leakage-free chronological splitting and window-overlap purge.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/replay_actuator.png" alt="DAPHNET Replay and Actuator" width="100%">
+  <br>
+  <sub><b>DAPHNET Replay &amp; Actuator:</b> Continuous <code>64 Hz</code> playback of <code>S01R02.txt</code> (trained on <code>S01R01.txt</code>) with live ankle accelerometer plots and MQTT status cards.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/wokwi_fog_detected.png" alt="Wokwi ESP32 FoG Alert Active" width="100%">
+  <br>
+  <sub><b>Wokwi Actuator Triggered:</b> Simulated ESP32 receiving a <code>FOG</code> command on <code>gaitguard/demo/ankle-fog-7f3a9c</code>, activating the GPIO 25 LED and GPIO 18 buzzer.</sub>
+</p>
+
+### Demonstrations
+
+<p align="center">
+  <img src="assets/demos/wokwi_mqtt_replay.gif" alt="Wokwi and MQTT Replay Demonstration" width="100%">
+  <br>
+  <sub><b>End-to-End Replay → MQTT → Wokwi Workflow:</b> DAPHNET replay crosses a freeze onset on <code>S01R02.txt</code>, publishes <code>FOG</code>/<code>CLEAR</code> transitions via <code>test.mosquitto.org</code> (<code>QoS 0</code>, bottom right), and toggles the simulated ESP32 LED, buzzer, and serial monitor (top right).</sub>
+</p>
+
+<p align="center">
+  <img src="assets/demos/biomechanics.gif" alt="OpenSim Gait2392 3D Viewer Demonstration" width="100%">
+  <br>
+  <sub><b>Synchronized OpenSim Biomechanics Viewer:</b> Passive <code>Gait2392</code> 3D normal-gait reference polling <code>replay_state.json</code>, animating during <code>NORMAL</code> walking and pausing in place when <code>FOG ALERT ACTIVE</code> arrives (not Parkinsonian or FoG kinematics).</sub>
+</p>
 
 **Quick Launch** *(install from root [`requirements.txt`](requirements.txt); see [`prototype/README.md`](prototype/README.md) for local dataset placement)*:
 
