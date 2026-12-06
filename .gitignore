@@ -1,8 +1,13 @@
+
 # ============================================================
 # Gait Guard AI — Root .gitignore
 # ============================================================
 
-# Python bytecode & caches
+
+# ------------------------------------------------------------
+# Python & Build Artifacts
+# ------------------------------------------------------------
+
 __pycache__/
 *.py[cod]
 *$py.class
@@ -11,21 +16,33 @@ __pycache__/
 build/
 dist/
 
-# Test, lint, and type-check caches
+
+# ------------------------------------------------------------
+# Testing, Linting & Coverage
+# ------------------------------------------------------------
+
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
 
-# Virtual & Conda environments
+
+# ------------------------------------------------------------
+# Virtual Environments
+# ------------------------------------------------------------
+
 .venv/
 venv/
 env/
 .conda/
 prototype/.venv/
 
-# IDE & OS files
+
+# ------------------------------------------------------------
+# IDE & Operating System Files
+# ------------------------------------------------------------
+
 .vscode/
 .idea/
 .DS_Store
@@ -34,7 +51,11 @@ desktop.ini
 *.swp
 *.swo
 
-# Logs & temporary files
+
+# ------------------------------------------------------------
+# Logs & Temporary Files
+# ------------------------------------------------------------
+
 *.log
 *.tmp
 *.bak
@@ -42,7 +63,11 @@ desktop.ini
 *.zip
 *.tar.gz
 
-# Secrets & local environment files
+
+# ------------------------------------------------------------
+# Secrets & Local Configuration
+# ------------------------------------------------------------
+
 .env
 .env.*
 .streamlit/secrets.toml
@@ -51,59 +76,53 @@ desktop.ini
 *credentials*.json
 *secret*.json
 
-# Runtime cross-session IPC state (generated at runtime)
+
+# ------------------------------------------------------------
+# Runtime State & IPC
+# ------------------------------------------------------------
+
 prototype/runtime/replay_state.json
 prototype/runtime/*.tmp
 
-# PlatformIO / firmware local build & IDE caches
+
+# ------------------------------------------------------------
+# Firmware & PlatformIO
+# ------------------------------------------------------------
+
 prototype/hardware/**/.pio/
 prototype/hardware/**/.vscode/
 
-# Downloaded external datasets & large raw sensor files (> GitHub limits)
+
+# ------------------------------------------------------------
+# External Datasets & Local Acquisitions
+# ------------------------------------------------------------
+
 research/dataset_feasibility/sources/
 prototype/data/daphnet/
 prototype/data/FoG-star/sensor_data.csv
+prototype/data/FoG-star/clinical_data.csv
+prototype/data/acquisitions/
 
-# Local hardware serial session recordings (user captures)
-prototype/data/acquisitions/*.csv
-prototype/data/acquisitions/*.json
 
-# Large generated feature caches & raw per-window prediction dumps
-# (preserves manifest.json, metrics_summary.json, config_snapshot.json, and .md reports)
+# ------------------------------------------------------------
+# Generated Experiment Artifacts
+# ------------------------------------------------------------
+
+# Large feature caches and per-window prediction dumps
 research/experiments/**/features_*.npz
 research/experiments/**/predictions_*.csv
 research/experiments/**/loso_predictions*.csv
 research/experiments/**/holdout_predictions*.csv
+research/experiments/**/runs/**/predictions/
 
-# ============================================================
-# Excluded project materials
-# ============================================================
+# Model checkpoints
+checkpoints/
+model_checkpoints/
 
-# Literature review working directory and screening artifacts
-agent_screening/
-lit_review/
-papers/
 
-# Internal project scaffolding (not required for public repo)
-PROJECT_SCAFFOLD.md
-PROJECT_SCAFFOLD.json
-
-# Agent-specific local tooling and instructions
-prototype/.agents/
-
-# ============================================================
-# Additional data and generated artefact exclusions
-# ============================================================
-
-# Local physical sensor acquisition sessions
-prototype/data/acquisitions/
-
-# External research datasets
-prototype/data/daphnet/
-prototype/data/FoG-star/sensor_data.csv
-
-# FoG-STAR participant-level clinical data
-prototype/data/FoG-star/clinical_data.csv
+# ------------------------------------------------------------
+# Internal Research & Project Materials
+# ------------------------------------------------------------
 
 # Literature review working materials
 agent_screening/
@@ -116,10 +135,3 @@ PROJECT_SCAFFOLD.json
 
 # Agent-specific local tooling
 prototype/.agents/
-
-# Generated model checkpoints (not source or release models)
-checkpoints/
-model_checkpoints/
-
-# Generated per-window predictions inside experiment runs
-research/experiments/**/runs/**/predictions/
